@@ -13,18 +13,52 @@ a{color:#005baa}a:hover{color:#00427c}
 *{box-sizing:border-box}
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f3903f;outline-offset:3px}
-.gd{position:relative;height:420px}
-.gd-dot{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;transition:left 1.6s cubic-bezier(.6,0,.2,1),top 1.6s cubic-bezier(.6,0,.2,1),background .8s}
-.gd-line{position:absolute;left:6%;right:6%;top:50%;height:3px;margin-top:-1.5px;background:#005baa;border-radius:2px;transform:scaleX(0);transform-origin:0 50%;transition:transform 1.2s cubic-bezier(.6,0,.2,1) 1.2s}
-.gd-on .gd-line{transform:scaleX(1)}
-.gd-cap{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;font-size:14px;font-weight:600}
-.gd-a{transition:opacity .6s}.gd-b{opacity:0;transition:opacity .6s 1.8s}
-.gd-on .gd-a{opacity:0}.gd-on .gd-b{opacity:1}
+.nw{position:relative;height:600px;border-radius:20px;background:#F4F8FC;overflow:hidden}
+.nw-svg{position:absolute;inset:0;width:100%;height:100%}
+.nw-sp{fill:none;vector-effect:non-scaling-stroke;stroke-dasharray:1600;stroke-dashoffset:1600;transition:stroke-dashoffset .9s cubic-bezier(.6,0,.2,1);transition-delay:calc(1.6s + var(--i) * 60ms)}
+.nw-sp-pl{stroke-width:2.5;stroke:#005baa}.nw-sp-pa{stroke-width:1;stroke:#7fa6cc}
+.nw.on .nw-sp{stroke-dashoffset:0}
+.nw-it{position:absolute;width:0;height:0;left:var(--sx);top:var(--sy);z-index:1;transition:left 1.3s cubic-bezier(.6,0,.2,1),top 1.3s cubic-bezier(.6,0,.2,1);transition-delay:calc(var(--i) * 45ms)}
+.nw.on .nw-it{left:var(--ex);top:var(--ey)}
+.nw-card{position:absolute;left:0;top:0;width:180px;padding:10px 12px;border-radius:8px;background:#FFFFFF;border:1px solid #dce3eb;box-shadow:0 10px 24px -16px rgba(0,64,122,.5);transform:rotate(var(--r));transform-origin:0 0;overflow:hidden;interpolate-size:allow-keywords;transition:width .8s cubic-bezier(.6,0,.2,1),height .8s cubic-bezier(.6,0,.2,1),padding .8s cubic-bezier(.6,0,.2,1),margin .8s cubic-bezier(.6,0,.2,1),border-radius .8s cubic-bezier(.6,0,.2,1),transform .8s cubic-bezier(.6,0,.2,1),box-shadow .8s cubic-bezier(.6,0,.2,1),background .5s,border-color .5s;transition-delay:calc(var(--i) * 45ms + .45s)}
+.nw.on .nw-card{width:12px;height:12px;padding:0;margin:-6px 0 0 -6px;border-radius:50%;background:#7fa6cc;border-color:#7fa6cc;transform:none;box-shadow:0 0 0 4px #F4F8FC}
+.nw.on .nw-pl .nw-card{width:18px;height:18px;margin:-9px 0 0 -9px;background:#005baa;border-color:#005baa}
+.nw-txt{transition:opacity .3s;transition-delay:calc(var(--i) * 45ms + .3s)}
+.nw.on .nw-txt{opacity:0}
+.nw-kind{font-size:11.5px;font-weight:700}.nw-pl .nw-kind{color:#00407A}.nw-pa .nw-kind{color:#8a4410}
+.nw-name{font-size:13.5px;line-height:1.35;color:#2E3B4E}
+.nw-lb{position:absolute;top:0;transform:translateY(-50%);opacity:0;transition:opacity .5s;transition-delay:calc(2.2s + var(--i) * 60ms)}
+.nw.on .nw-lb{opacity:1}
+.nw-lb-r{left:16px}.nw-lb-l{right:16px;text-align:right}
+.nw-pl .nw-lb{width:150px;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:15px;color:#00407A;background:#F4F8FC;padding:2px 4px;border-radius:4px}
+.nw-pl .nw-lb-r{left:20px}.nw-pl .nw-lb-l{right:20px}
+.nw-pa .nw-lb{font-size:12.5px;line-height:1.3;color:#2E3B4E;width:170px}
+.nw-it .nw-lb-t{left:0;top:-14px;width:auto;transform:translate(-50%,-100%);white-space:nowrap}
+.nw-hub{position:absolute;left:50%;top:46%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:#005baa;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:20px;box-shadow:0 0 0 10px rgba(0,91,170,.12);transform:scale(0);z-index:2;transition:transform .7s cubic-bezier(.3,1.4,.5,1) 1.3s}
+.nw.on .nw-hub{transform:scale(1)}
+.nw-key{position:absolute;left:24px;top:18px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:#56657a;opacity:0;transition:opacity .5s 2.8s}
+.nw-key span{display:inline-flex;align-items:center;gap:8px}
+.nw.on .nw-key{opacity:1}
+.nw-cap{position:absolute;left:24px;right:24px;bottom:18px;display:flex;justify-content:space-between;gap:6px 24px;font-size:14px;font-weight:600}
+.nw-a{color:#56657a;transition:opacity .6s}.nw-b{color:#00407A;opacity:0;transition:opacity .6s 2.6s}
+.nw.on .nw-a{opacity:0}.nw.on .nw-b{opacity:1}
+@media (max-width: 760px){
+.nw{height:1120px}.nw-svg{display:none}
+.nw::before{content:"";position:absolute;left:41px;top:150px;bottom:110px;width:2px;background:#7fa6cc}
+.nw-hub{left:42px;top:84px;width:72px;height:72px;margin:-36px 0 0 -36px;font-size:16px;box-shadow:none}
+.nw-card{width:150px}
+.nw.on .nw-it{left:42px;top:calc(190px + var(--i) * 52px)}
+.nw.on .nw-pa{top:calc(214px + var(--i) * 52px)}
+.nw .nw-it .nw-lb{left:22px;right:auto;top:0;width:250px;text-align:left;white-space:normal;transform:translateY(-50%)}
+.nw-key{top:auto;bottom:70px}
+.nw-cap{flex-direction:column}
+}
+@media (prefers-reduced-motion: reduce){.nw-sp,.nw-it,.nw-card,.nw-txt,.nw-lb,.nw-hub,.nw-key,.nw-a,.nw-b{transition:none !important}}
 .pl{display:flex;flex-wrap:wrap;gap:10px}
 .pl-chip{padding:10px 16px;border-radius:999px;border:1px solid #dce3eb;background:#FFFFFF;font-size:15px;font-weight:600;color:#64758a;transition:all .5s}
 .pl-on{background:#005baa;border-color:#005baa;color:#FFFFFF}
 .ct{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:clamp(56px,7vw,104px);line-height:1;letter-spacing:-.05em;color:#FFFFFF;font-variant-numeric:tabular-nums}
-@media (prefers-reduced-motion: reduce){.gd-dot,.gd-line,.gd-a,.gd-b,.pl-chip{transition:none !important}}
+@media (prefers-reduced-motion: reduce){.pl-chip{transition:none !important}}
 
 @media (prefers-reduced-motion: no-preference) {
 @supports (animation-timeline: view()) {
@@ -67,19 +101,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </header>
 
 <!-- A1 HERO -->
-<section id="top" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">A1</span>Hero: scattered care, joined up</span></sc-if>
+<section id="top" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">A1</span>Hero: research and partners network</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 96px 32px 64px">
 <p style="margin: 0 0 20px; font-size: 15px; font-weight: 600; color: {{accent}}">About Amagi</p>
 <h1 style="margin: 0; max-width: 1100px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(40px, 6.2vw, 92px); line-height: 1; letter-spacing: -0.04em; color: #00407A">So no family has to find its own way through dementia care.</h1>
 <p style="margin: 28px 0 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #56657a">Amagi Health Ltd is a UK-registered digital health company. We make a clinical triage tool that joins up dementia care across care homes, GP practices and the services around them.</p>
 </div>
 <div style="max-width: 1320px; margin: 0 auto; padding: 0 32px 104px">
-<p class="sr">An animation: fourteen dots, each a moment of care, start scattered across the space, then move into a single line along a pathway.</p>
-<div ref="{{gdRef}}" class="{{gdCls}}" aria-hidden="true" style="border-radius: 20px; background: #F4F8FC; overflow: hidden">
-<div class="gd-line"></div>
-<sc-for list="{{dots}}" as="d" hint-placeholder-count="14"><span class="gd-dot" style="{{d.style}}"></span></sc-for>
-<div class="gd-cap" style="padding: 18px 24px"><span class="gd-a" style="color: #56657a">Care today: notes in different places, nobody holding the thread</span><span class="gd-b" style="color: #00407A">With Amagi: one pathway, one record, a person accountable at every step</span></div>
+<p class="sr">An animation: fifteen cards start scattered across the space. Five are places where the research took place: Jamaica, The wider Caribbean, Other low- and middle-income countries, The United States and The United Kingdom. Ten are partners: Mint Memory Clinic, Hospice of the Valley Dementia Care and Education Campus, Caribbean Community of Retired Persons, The Caribbean College of Family Physicians, Association of General Practitioners of Jamaica, British Caribbean Doctors and Dentists Association, Black Heritage Support Service, Dementia Prevention UK, Shrewd Minds and Population-Level Approaches to Dementia Risk Reduction. They pull together into one network, with Amagi at the centre, the research places close around it and the partners around them.</p>
+<div ref="{{nwRef}}" class="{{nwCls}}" aria-hidden="true">
+<svg class="nw-svg" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false"><sc-for list="{{nwItems}}" as="n"><line class="{{n.sp}}" x1="50" y1="46" x2="{{n.ex}}" y2="{{n.ey}}" style="--i: {{n.i}}"></line></sc-for></svg>
+<sc-for list="{{nwItems}}" as="n" hint-placeholder-count="15"><div class="{{n.cls}}" style="{{n.style}}"><div class="nw-card"><div class="nw-txt"><div class="nw-kind">{{n.kind}}</div><div class="nw-name">{{n.name}}</div></div></div><span class="{{n.lb}}">{{n.name}}</span></div></sc-for>
+<div class="nw-hub">Amagi</div>
+<div class="nw-key"><span><span style="width: 10px; height: 10px; border-radius: 50%; background: #005baa"></span>Where the research took place</span><span><span style="width: 8px; height: 8px; border-radius: 50%; background: #7fa6cc"></span>Partners</span></div>
+<div class="nw-cap"><span class="nw-a">Fifteen years of research across the Caribbean, the US and the UK</span><span class="nw-b">Amagi brings that research and those partners together</span></div>
 </div>
+<p style="margin: 12px 0 0; font-size: 13px; color: #64758a">[confirm: the current partner list]</p>
 </div>
 </section>
 
@@ -163,7 +200,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 {
 
 class Component extends DCLogic {
-gdRef = (el) => { this.gdEl = el; };
+nwRef = (el) => { this.nwEl = el; };
 plRef = (el) => { this.plEl = el; };
 ctRef = (el) => { this.ctEl = el; };
 reduced() { return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
@@ -178,7 +215,7 @@ for (let i = 1; i <= steps; i++) { this.timers.push(setTimeout(() => this.setSta
 }
 componentDidMount() {
 this.timers = []; this.ios = [];
-this.ios.push(this.watch(this.gdEl, () => { if (this.reduced()) { this.setState({ gd: true }); return; } this.timers.push(setTimeout(() => this.setState({ gd: true }), 500)); }));
+this.ios.push(this.watch(this.nwEl, () => { this.timers.push(setTimeout(() => this.setState({ nw: true }), 600)); }));
 this.ios.push(this.watch(this.plEl, () => this.seq('pl', 5, 350)));
 this.ios.push(this.watch(this.ctEl, () => {
 if (this.reduced()) { this.setState({ ct: 1 }); return; }
@@ -189,11 +226,24 @@ componentWillUnmount() { (this.timers || []).forEach(clearTimeout); (this.ios ||
 renderVals() {
 const st = this.state || {};
 const accent = this.props.accent ?? '#005baa';
-const D = [[26.8, 15.4, 6.0, 50], [40.9, 19.2, 12.8, 50], [11.9, 36.9, 19.5, 50], [86.8, 65.6, 26.3, 50], [73.3, 24.0, 33.1, 50], [53.2, 27.9, 39.8, 50], [21.2, 15.6, 46.6, 50], [24.9, 74.8, 53.4, 50], [78.9, 66.1, 60.2, 50], [76.4, 21.9, 66.9, 50], [33.3, 53.1, 73.7, 50], [70.4, 69.5, 80.5, 50], [83.4, 14.2, 87.2, 50], [59.3, 56.4, 94.0, 50]];
-const on = !!st.gd;
-const dots = D.map((d, i) => ({ style: 'left: ' + (on ? d[2] : d[0]) + '%; top: ' + (on ? d[3] : d[1]) + '%; background: ' + (on ? '#005baa' : (i % 3 === 0 ? '#c98a12' : '#a9b5c3')) + '; transition-delay: ' + (i * 0.04).toFixed(2) + 's' }));
+const PL = ['Jamaica', 'The wider Caribbean', 'Other low- and middle-income countries', 'The United States', 'The United Kingdom'];
+const PA = ['Mint Memory Clinic', 'Hospice of the Valley Dementia Care and Education Campus', 'Caribbean Community of Retired Persons', 'The Caribbean College of Family Physicians', 'Association of General Practitioners of Jamaica', 'British Caribbean Doctors and Dentists Association', 'Black Heritage Support Service', 'Dementia Prevention UK', 'Shrewd Minds', 'Population-Level Approaches to Dementia Risk Reduction'];
+// Fixed-seed PRNG so the scattered start layout is the same on every load.
+let seed = 20261126;
+const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const rng = (lo, hi) => lo + rnd() * (hi - lo);
+const ROT = [-6, -4, -3, 3, 4, 6];
+const nwItems = PL.map((n) => [n, true]).concat(PA.map((n) => [n, false])).map(([name, place], i) => {
+const k = place ? i : i - 5;
+const a = (place ? -90 + k * 72 : -72 + k * 36) * Math.PI / 180;
+const ex = +(50 + (place ? 19 : 33) * Math.cos(a)).toFixed(2), ey = +(46 + (place ? 25 : 37) * Math.sin(a)).toFixed(2);
+const sx = (3 + (i % 5) * 19 + rng(-2, 3)).toFixed(2), sy = (6 + Math.floor(i / 5) * 27 + rng(-3, 5)).toFixed(2);
+const r = ROT[Math.floor(rnd() * ROT.length)];
+const side = ex < 49 ? 'l' : ex > 51 ? 'r' : 't';
+return { i, name, kind: place ? 'Research' : 'Partner', ex, ey, cls: 'nw-it ' + (place ? 'nw-pl' : 'nw-pa'), lb: 'nw-lb nw-lb-' + side, sp: 'nw-sp ' + (place ? 'nw-sp-pl' : 'nw-sp-pa'), style: '--i: ' + i + '; --sx: ' + sx + '%; --sy: ' + sy + '%; --ex: ' + ex + '%; --ey: ' + ey + '%; --r: ' + r + 'deg' };
+});
 const pl = st.pl || 0, ct = st.ct || 0;
-const v = { accent, labels: this.props.labels ?? true, gdRef: this.gdRef, plRef: this.plRef, ctRef: this.ctRef, dots, gdCls: 'gd' + (on ? ' gd-on' : ''), c1: Math.round(15 * ct), c2: Math.round(8 * ct) };
+const v = { accent, labels: this.props.labels ?? true, nwRef: this.nwRef, plRef: this.plRef, ctRef: this.ctRef, nwItems, nwCls: 'nw' + (st.nw ? ' on' : ''), c1: Math.round(15 * ct), c2: Math.round(8 * ct) };
 for (let i = 0; i < 5; i++) v['pl' + i] = 'pl-chip' + (pl > i ? ' pl-on' : '');
 return v;
 }
