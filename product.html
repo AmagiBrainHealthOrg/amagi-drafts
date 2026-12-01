@@ -101,7 +101,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 }
 }
 
-</style>
+.ish{background:#ffd75e;color:#3d2a00;font-weight:600;font-style:normal;padding:1px 6px;border-radius:4px}.us{background:#e9edf2;color:#6a7686;font-weight:400;font-style:italic;padding:1px 6px;border-radius:4px}.mk-key{position:fixed;left:12px;bottom:12px;z-index:9999;background:#fff;border:1px solid #d5dce5;border-radius:8px;padding:8px 10px;font:13px/1.5 system-ui,sans-serif;color:#26313f;box-shadow:0 2px 10px rgba(0,0,0,.12);max-width:calc(100vw - 24px)}</style>
 
 </head>
 <body>
@@ -386,7 +386,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 </div>
 </sc-for>
 </div>
-<p style="margin: 20px 0 0; font-size: 13px; color: #64758a">Illustrative services. [confirm: the services in Amagi's curated library and how they are named on the site]</p>
+<p style="margin: 20px 0 0; font-size: 13px; color: #64758a">Illustrative services. <span class="ish">[Ishtar: which services are in the library, and how should we name them?]</span></p>
 </div>
 </section>
 
@@ -432,7 +432,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 </div>
 </div>
 <div style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; padding: 22px 26px; border-radius: 14px; background: #FFFFFF; border: 1px solid #dce3eb">
-<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #00407A"><strong>On the Class IIa Software as a Medical Device pathway.</strong> [confirm: the regulatory steps Amagi wants listed here]</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #00407A"><strong>On the Class IIa Software as a Medical Device pathway.</strong> <span class="ish">[Ishtar: which regulatory steps should we list here?]</span></p>
 <a href="clinical-safety.html" style="font-weight: 600; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px">Read about clinical safety <span aria-hidden="true">→</span></a>
 </div>
 </div>
@@ -443,7 +443,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <div style="position: relative; max-width: 1320px; margin: 0 auto; padding: 120px 32px 168px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px">
 <div style="flex: 1 1 560px">
 <h2 class="w-rise" style="margin: 0 0 16px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.5vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #FFFFFF">See one observation travel through Amagi, live.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #dceafb">We'll walk you through it with your own team's day in mind. [confirm: current pilot or co-design offer]</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #dceafb">We'll walk you through it with your own team's day in mind. <span class="ish">[Ishtar: what is the current pilot or co-design offer?]</span></p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="contact.html" style="text-decoration: none; background: #FFFFFF; color: #00407A; padding: 14px 22px; border-radius: 6px; font-weight: 600; font-size: 16px; min-height: 48px; display: inline-flex; align-items: center">Book a demo</a>
@@ -455,7 +455,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 
 <footer style="position: relative; border-top: 1px solid #e3e7ed"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P9</span>Footer</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 36px 32px 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 14px; color: #56657a">
-<span>© 2026 Amagi Health Ltd. [confirm: company registration details]</span>
+<span>© 2026 Amagi Health Ltd. <span class="us">[Tandem: company details]</span></span>
 <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 12px 24px"><a href="product.html" style="text-decoration: none; color: #56657a">Product</a><a href="clinical-safety.html" style="text-decoration: none; color: #56657a">Clinical safety</a><a href="about.html" style="text-decoration: none; color: #56657a">About</a><a href="contact.html" style="text-decoration: none; color: #56657a">Contact</a><a href="privacy.html" style="text-decoration: none; color: #56657a">Privacy</a><a href="accessibility.html" style="text-decoration: none; color: #56657a">Accessibility</a><a href="terms.html" style="text-decoration: none; color: #56657a">Terms</a></nav>
 </div>
 </footer>
@@ -532,7 +532,7 @@ const R = [
 ['Care worker', 'Writes down what they notice, and never makes the clinical call alone.', 'Logs observations and check-ins and can suggest medicines for a GP to review. The rules set the rating; a supervisor checks it.', ['act', 'see', 'act', 'see']],
 ['Supervisor', 'Confirms or overrides every rating, against the clock.', 'Works the review queue, gives a reason for every override, messages staff, logs the memory clinic referral and can refer a client to social prescribing.', ['see', 'act', 'see', 'act']],
 ['GP', 'Records the diagnosis and keeps the medicines safe.', 'Records the outcome from the memory clinic letter, confirms, rejects or prescribes medicines, and sees clinical alerts along with any override and its reason.', ['see', 'see', 'act', 'see']],
-['Social prescriber', 'Supports the family without ever seeing clinical notes.', 'Sees the referral reason and its status, and logs their own psychosocial visits. Clinical observations, ratings, diagnoses and medicines stay hidden. [confirm: social prescribing is live by launch]', ['hide', 'hide', 'hide', 'act']]
+['Social prescriber', 'Supports the family without ever seeing clinical notes.', 'Sees the referral reason and its status, and logs their own psychosocial visits. Clinical observations, ratings, diagnoses and medicines stay hidden. [Tandem: social prescribing is live by launch]', ['hide', 'hide', 'hide', 'act']]
 ];
 const ri = st.role || 0;
 const roles = R.map((r, i) => ({ name: r[0], pressed: i === ri ? 'true' : 'false', pick: () => this.setState({ role: i, locked: true }), style: i === ri ? 'background: ' + accent + '; color: #FFFFFF; border: 1px solid ' + accent : 'background: #FFFFFF; color: #00407A; border: 1px solid #a9b5c3' }));
@@ -547,7 +547,7 @@ const panels = P.map((p, i) => ({ title: p[0], body: p[1], tag: vis[i] === 'act'
 const PERSON = 'background: #005baa; color: #FFFFFF', AUTO = 'background: #e3eefa; color: #00427c', END = 'background: #eef2f6; color: #2E3B4E';
 const W = [
 ['Pre-screen', 'Care staff log what they notice on the pre-diagnosis form, and the rules rate every observation.', [['Review deadlines: 4 hours for Urgent, 48 hours for High', '#e93e39'], ['Amber pattern escalation', '#c98a12'], ['Carer strain alerts', '#c98a12']], 'A person', PERSON, 'A supervisor confirms a Red, or raises a rating to Red. If a Red sits unreviewed past 4 hours, screening opens anyway.', 'Supervisor confirms a Red'],
-['Screening', "A trained staff member records the result of a screening tool given in person. Amagi records the result; it doesn't score the test. [confirm: the screening tools in use]", [['Only staff certified for a tool can record its result', '#005baa'], ['A borderline score asks for clinical judgement first', '#c98a12']], 'Automatic', AUTO, "A score past the tool's referral threshold, or a clinical judgement flag, moves the client on by itself.", 'Score past the threshold'],
+['Screening', "A trained staff member records the result of a screening tool given in person. Amagi records the result; it doesn't score the test. [Ishtar: which screening tools are in use?]", [['Only staff certified for a tool can record its result', '#005baa'], ['A borderline score asks for clinical judgement first', '#c98a12']], 'Automatic', AUTO, "A score past the tool's referral threshold, or a clinical judgement flag, moves the client on by itself.", 'Score past the threshold'],
 ['Referred', 'The client needs a memory clinic referral, and Amagi keeps asking until it is logged.', [['Referral overdue at 14 days', '#c98a12']], 'A person', PERSON, 'A supervisor or GP logs the memory clinic referral. Its date starts the waiting clock.', 'Referral logged'],
 ['Waiting', 'The wait for an assessment, held rather than forgotten.', [['Check-ins at 30 and 90 days', '#3c8a3f'], ['Appointment chase at 8 weeks with no date', '#c98a12'], ['Two or more changes at a check-in notify the GP', '#c98a12']], 'A person', PERSON, 'The GP records the diagnosis from the memory clinic letter.', 'GP records the diagnosis'],
 ['Diagnosed', 'Observations switch to the post-diagnosis form.', [['Lewy body medicine check the moment the diagnosis is recorded', '#e93e39'], ['Annual review warning 8 weeks ahead', '#3c8a3f']], 'A person', PERSON, 'A supervisor discharges the client, with a written reason.', 'Discharged with a reason'],
@@ -583,5 +583,5 @@ resources, fanCls: 'fn' + (st.fan ? ' fn-play' : '')
 dcBoot(Component, {"labels": false, "accent": "#005baa"});
 }
 </script>
-</body>
+<div class="mk-key" aria-hidden="true"><span class="ish">Ishtar</span> over to you &nbsp; <span class="us">Tandem</span> we'll fill these in</div></body>
 </html>
