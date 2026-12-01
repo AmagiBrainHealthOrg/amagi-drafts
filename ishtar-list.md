@@ -1,0 +1,6 @@
+- Partners & funders (and OK to show logos?)
+- A photo of you
+- Which advisers we can name
+- Where you are with DTAC / DCB0129
+- Current pilot offer
+- A few facts to check (the 15 years, figures, contact details)
