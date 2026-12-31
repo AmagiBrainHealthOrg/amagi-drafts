@@ -210,7 +210,7 @@ h1,h2,h3{text-wrap:balance}
 <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid #dce3eb">
 <div style="font-size: 13px; font-weight: 600; color: #56657a">If the clock runs out</div>
 <div style="margin-top: 10px; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 10px; background: #FFFFFF; border: 1px solid #e93e39"><span class="al-pulse" style="flex: none; width: 10px; height: 10px; border-radius: 50%; background: #e93e39"></span><span style="font-size: 14.5px; font-weight: 600; color: #a3201c">Urgent review overdue</span></div>
-<p style="margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: #56657a">Amagi checks every 15 minutes. A missed review is marked overdue and raises an alert to the same supervisor inside the platform. It doesn't send an email or text. If an Urgent review is missed while a client is in Pre-screen, the client also moves to Screening.</p>
+<p style="margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: #56657a">Amagi checks every 15 minutes. A missed review is marked overdue and raises an alert to the same supervisor inside the platform. If an Urgent review is missed while a client is in Pre-screen, the client also moves to Screening.</p>
 </div>
 </div>
 </div>
@@ -271,7 +271,7 @@ h1,h2,h3{text-wrap:balance}
 <div style="position: relative; max-width: 1320px; margin: 0 auto; padding: 120px 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px">
 <h2 class="w-rise" style="margin: 0; flex: 1 1 100%; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Alerts that need an answer.</h2>
-<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #2E3B4E">Amagi watches the calendar so nobody has to. Every alert says what clears it, and none can be closed without someone writing down what they did.</p>
+<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #2E3B4E">Amagi watches the calendar so nobody has to. Every alert says what clears it, and none can be closed until someone logs a response or completes the missing step.</p>
 </div>
 <div role="list" style="margin: 56px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px">
 <sc-for list="{{alerts}}" as="a" hint-placeholder-count="6">
@@ -543,7 +543,7 @@ const PERSON = 'background: #005baa; color: #FFFFFF', AUTO = 'background: #e3eef
 const W = [
 ['Pre-screen', 'Practice staff log what they notice on the pre-diagnosis form, and the rules rate every observation.', [['Review deadlines: 4 hours for Urgent, 48 hours for High', '#e93e39'], ['Amber pattern escalation', '#c98a12'], ['Carer strain alerts', '#c98a12']], 'A person', PERSON, 'A supervisor confirms a Red, or raises a rating to Red. If a Red sits unreviewed past 4 hours, screening opens anyway.', 'Supervisor confirms a Red'],
 ['Screening', "A trained staff member records the result of a screening tool given in person. Amagi records the result; it doesn't score the test.", [['Only staff certified for a tool can record its result', '#005baa'], ['A borderline score asks for clinical judgement first', '#c98a12']], 'Automatic', AUTO, "A score past the tool's referral threshold, or a clinical judgement flag, moves the client on by itself.", 'Score past the threshold'],
-['Referred', 'The client needs a memory clinic referral, and Amagi keeps asking until it is logged.', [['Referral overdue at 14 days', '#c98a12']], 'A person', PERSON, 'A supervisor or GP logs the memory clinic referral. Its date starts the waiting clock.', 'Referral logged'],
+['Referred', 'The client needs a memory clinic referral, and Amagi keeps asking until it is logged.', [['Referral overdue at 14 days', '#c98a12']], 'A person', PERSON, 'A supervisor logs the memory clinic referral. Its date starts the waiting clock.', 'Referral logged'],
 ['Waiting', "Amagi tracks the wait for a memory clinic appointment and prompts your team to chase it. It doesn't assume a clinic's waiting time, which depends on the local referral pathway.", [['Check-ins at 30 and 90 days', '#3c8a3f'], ['Appointment chase at 8 weeks with no date', '#c98a12'], ['Two or more changes at a check-in notify the GP', '#c98a12']], 'A person', PERSON, 'The GP records the diagnosis from the memory clinic letter.', 'GP records the diagnosis'],
 ['Diagnosed', 'Observations switch to the post-diagnosis form.', [['Lewy body medicine check the moment the diagnosis is recorded', '#e93e39'], ['Annual review warning 8 weeks ahead', '#3c8a3f']], 'A person', PERSON, 'A supervisor discharges the client, with a written reason.', 'Discharged with a reason'],
 ['Discharged', 'The pathway is closed, and the reason stays on the record.', [['The full history stays on the record', '#64758a']], 'Closed', END, 'Nothing. The pathway only moves forward.', 'Pathway closed']
