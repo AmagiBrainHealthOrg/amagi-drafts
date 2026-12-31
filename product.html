@@ -49,10 +49,6 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 /* roles */
 .rl-panel{position:relative;border:1px solid #dce3eb;border-radius:12px;padding:16px 18px;background:#FFFFFF;transition:background .4s,border-color .4s,box-shadow .4s}
 .rl-act{border-color:#005baa;background:#F4F8FC;box-shadow:inset 4px 0 0 #005baa}
-.rl-veil{position:absolute;inset:0;border-radius:12px;background:repeating-linear-gradient(-45deg,#eef2f6 0 10px,#e3e7ed 10px 20px);display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:600;color:#2E3B4E;opacity:0;transform:scale(1.02);transition:opacity .45s,transform .45s;pointer-events:none}
-.rl-hide .rl-veil{opacity:1;transform:none}
-.rl-hide .rl-body{filter:blur(5px)}
-.rl-body{transition:filter .45s}
 /* medication */
 .md-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:8px;border:1px solid #e3e7ed;background:#FFFFFF;transition:background .4s,border-color .4s}
 .md-ok{border-color:#cfe3d0}
@@ -81,7 +77,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 .ps-b{animation-delay:-2.5s}
 @keyframes psSwap{0%,40%{opacity:1;filter:none}50%,90%{opacity:0;filter:blur(6px)}100%{opacity:1;filter:none}}
 .pp-paused .tk,.pp-paused .ps-a,.pp-paused .ps-b,.pp-paused .al-pulse{animation-play-state:paused}
-@media (prefers-reduced-motion: reduce){.pw-num,.pw-line-fill,.pj-card,.pj-dot,.pj-pop,.pj-fill,.rg,.al-card,.al-log,.rl-panel,.rl-veil,.rl-body,.md-row,.md-flag,.fn-card,.fn-lines{transition:none !important}.al-pulse,.tk,.ps-a,.ps-b{animation:none !important}.ps-b{opacity:0}}
+@media (prefers-reduced-motion: reduce){.pw-num,.pw-line-fill,.pj-card,.pj-dot,.pj-pop,.pj-fill,.rg,.al-card,.al-log,.rl-panel,.md-row,.md-flag,.fn-card,.fn-lines{transition:none !important}.al-pulse,.tk,.ps-a,.ps-b{animation:none !important}.ps-b{opacity:0}}
 @media (prefers-reduced-motion: no-preference) {
 @supports (animation-timeline: view()) {
 .w-rise{animation:wRise linear both;animation-timeline:view();animation-range:entry 5% cover 30%}
@@ -100,8 +96,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 @keyframes wProg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 }
 }
-
-.ish{background:#ffd75e;color:#3d2a00;font-weight:600;font-style:normal;padding:1px 6px;border-radius:4px}.us{background:#e9edf2;color:#6a7686;font-weight:400;font-style:italic;padding:1px 6px;border-radius:4px}.mk-key{position:fixed;left:12px;bottom:12px;z-index:9999;background:#fff;border:1px solid #d5dce5;border-radius:8px;padding:8px 10px;font:13px/1.5 system-ui,sans-serif;color:#26313f;box-shadow:0 2px 10px rgba(0,0,0,.12);max-width:calc(100vw - 24px)}</style>
+h1,h2,h3{text-wrap:balance}
+</style>
 
 </head>
 <body>
@@ -126,26 +122,27 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <!-- P1 HERO: one observation, all the way through -->
 <section id="top" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P1</span>Hero: one observation, all the way through</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 96px 32px 0">
-<p style="margin: 0 0 20px; font-size: 15px; font-weight: 600; color: {{accent}}">Product</p>
-<h1 style="margin: 0; max-width: 1080px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(40px, 6.2vw, 92px); line-height: 1; letter-spacing: -0.04em; color: #00407A">From a note on a shift to a decision on the record.</h1>
+<p style="margin: 0 0 20px; font-size: 15px; font-weight: 600; color: {{accent}}">For GP practice groups</p>
+<h1 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(40px, 6.2vw, 92px); line-height: 1; letter-spacing: -0.04em; color: #00407A">From a concern in the practice to a decision on the record.</h1>
 <div style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 48px">
-<p style="margin: 0; flex: 1 1 520px; max-width: 600px; font-size: 19px; line-height: 1.6; color: #56657a">Care staff write down what they notice. Amagi rates it, puts it in front of a named supervisor against a deadline, and makes sure something happens next.</p>
+<p style="margin: 0; flex: 1 1 520px; max-width: 720px; font-size: 19px; line-height: 1.6; color: #56657a">Amagi helps practice groups spot, review and follow up memory and brain-health concerns the same way at every site. Your team records what they notice. Amagi rates it, puts it in front of a named supervisor against a deadline, and makes sure something happens next.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="contact.html" style="text-decoration: none; background: {{accent}}; color: #FFFFFF; padding: 14px 22px; border-radius: 6px; font-weight: 600; font-size: 16px; min-height: 48px; display: inline-flex; align-items: center">Book a demo</a>
 <a href="#pathway" style="text-decoration: none; color: #00407A; border: 1px solid #a9b5c3; padding: 14px 22px; border-radius: 6px; font-weight: 500; font-size: 16px; min-height: 48px; display: inline-flex; align-items: center">See the pathway</a>
 </div>
 </div>
+<ul style="margin: 32px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px 36px; font-size: 16px; color: #2E3B4E"><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>One pathway across every practice in your group</li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>Review deadlines that raise an alert if they are missed</li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>A record of who did what, and when</li></ul>
 </div>
 
 <div style="background: linear-gradient(#FFFFFF 0, #FFFFFF 40px, #F4F8FC 40px); margin-top: 64px">
 <div ref="{{heroRef}}" style="max-width: 1320px; margin: 0 auto; padding: 0 32px 104px">
-<p class="sr">Illustrative example. A care worker logs an observation for client CLI-4F2A: memory problems often, disorientation occasionally, carer strain 2 of 3. Amagi's rules derive a High priority with memory and carer strain flags. The observation lands in the supervisor's review queue with 48 hours to review. The supervisor confirms High, messages the care worker, and five matched local resources are recommended for the family.</p>
+<p class="sr">Illustrative example. A care coordinator logs an observation for client CLI-4F2A: memory problems often, disorientation occasionally, carer strain 2 of 3. Amagi's rules derive a High priority with memory and carer strain flags. The observation lands in the supervisor's review queue with 48 hours to review. The supervisor confirms High and messages the care coordinator, and five matched services are recommended for the family, local ones first.</p>
 <div class="pj" aria-hidden="true" style="box-sizing: border-box; {{pjVar}}">
 <div class="pj-track"><div class="pj-fill" style="width: {{pjFill}}"></div></div>
 
 <div class="{{s1}}"><span class="pj-dot">1</span>
 <div class="pj-card">
-<div style="font-size: 12px; font-weight: 600; color: #56657a">Care worker · P. Mensah · 09:42</div>
+<div style="font-size: 12px; font-weight: 600; color: #56657a">Care coordinator · P. Mensah · 09:42</div>
 <div style="margin-top: 6px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 18px; color: #00407A">New observation · CLI-4F2A</div>
 <div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; font-size: 13.5px"><span>Memory problems</span><strong style="color: #00407A">Often</strong><span>Disorientation</span><strong style="color: #00407A">Occasionally</strong><span>Carer strain</span><strong style="color: #00407A">2 of 3</strong></div>
 <div style="margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: #F4F8FC; font-size: 13.5px; line-height: 1.45">“Asked about lunch three times before 10am.”</div>
@@ -177,7 +174,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <div style="margin-top: 6px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 18px; color: #00407A">Action, on the record</div>
 <ul style="margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 13.5px; line-height: 1.4">
 <li style="display: flex; gap: 8px"><span style="color: #3c8a3f; font-weight: 700">✓</span>Message sent to P. Mensah</li>
-<li style="display: flex; gap: 8px"><span style="color: #3c8a3f; font-weight: 700">✓</span>5 resources matched, local ones first</li>
+<li style="display: flex; gap: 8px"><span style="color: #3c8a3f; font-weight: 700">✓</span>5 services matched, local ones first</li>
 <li style="display: flex; gap: 8px"><span style="color: #c98a12; font-weight: 700">◷</span>A second High within 30 days raises a red escalation</li>
 </ul>
 </div></div>
@@ -191,14 +188,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <section id="deadlines" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P2</span>Review deadlines</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 120px 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px">
-<h2 class="w-rise" style="margin: 0; flex: 1 1 560px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Every flag has a clock on it.</h2>
-<p style="margin: 0; flex: 0 1 440px; font-size: 18px; line-height: 1.6; color: #56657a">The rating sets the deadline. Miss it, and Amagi escalates the case to the next level on its own.</p>
+<h2 class="w-rise" style="margin: 0; flex: 1 1 100%; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Every flag has a clock on it.</h2>
+<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #56657a">The rating sets the deadline. The clock starts at submission and runs around the clock, including nights, weekends and bank holidays.</p>
 </div>
 <div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
 <div class="w-rise" style="border: 1px solid #dce3eb; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; align-items: center; text-align: center; background: #FFFFFF">
 <div role="img" aria-label="Urgent: reviewed within 4 hours" style="position: relative; width: 100%; max-width: 208px; aspect-ratio: 1 / 1"><svg viewBox="0 0 200 200" width="100%" height="100%" aria-hidden="true" focusable="false" style="display: block; overflow: visible"><line x1="100" y1="2" x2="100" y2="12" stroke="#e93e39" stroke-width="1.75" stroke-linecap="round"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(90 100 100)"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(180 100 100)"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(270 100 100)"></line><circle cx="100" cy="100" r="82" fill="none" stroke="#dce3eb" stroke-width="1"></circle><circle cx="100" cy="100" r="82" fill="none" stroke="#e93e39" stroke-width="3" style="stroke-dasharray: {{u.dash}}; stroke-dashoffset: {{u.arcOff}}" transform="rotate(-90 100 100)"></circle><circle cx="{{u.cx}}" cy="{{u.cy}}" r="5.5" fill="#e93e39" stroke="#FFFFFF" stroke-width="2.5"></circle></svg><div aria-hidden="true" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-variant-numeric: tabular-nums"><span style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.1; letter-spacing: -0.02em; color: #a3201c">{{u.hm}}</span><span style="margin-top: 2px; font-size: 12px; line-height: 1.4; font-weight: 500; color: #64758a">{{u.s}}</span><span style="margin-top: 8px; font-size: 12px; line-height: 1.4; letter-spacing: 0.01em; color: #56657a">left of 4 hours</span></div></div>
 <h3 style="margin: 24px 0 6px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 24px; color: #a3201c">Urgent</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #2E3B4E">A red rating. Reviewed within 4 hours. The supervisor is told the moment it lands.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #2E3B4E">A red rating. Reviewed within 4 hours. It goes straight into the supervisor's review queue.</p>
 </div>
 <div class="w-rise" style="border: 1px solid #dce3eb; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; align-items: center; text-align: center; background: #FFFFFF">
 <div role="img" aria-label="High: reviewed within 48 hours" style="position: relative; width: 100%; max-width: 208px; aspect-ratio: 1 / 1"><svg viewBox="0 0 200 200" width="100%" height="100%" aria-hidden="true" focusable="false" style="display: block; overflow: visible"><line x1="100" y1="2" x2="100" y2="12" stroke="#c98a12" stroke-width="1.75" stroke-linecap="round"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(45 100 100)"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(90 100 100)"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(135 100 100)"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(180 100 100)"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(225 100 100)"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(270 100 100)"></line><line x1="100" y1="5" x2="100" y2="11" stroke="#a9b5c3" stroke-width="1.25" stroke-linecap="round" transform="rotate(315 100 100)"></line><circle cx="100" cy="100" r="82" fill="none" stroke="#dce3eb" stroke-width="1"></circle><circle cx="100" cy="100" r="82" fill="none" stroke="#c98a12" stroke-width="3" style="stroke-dasharray: {{h.dash}}; stroke-dashoffset: {{h.arcOff}}" transform="rotate(-90 100 100)"></circle><circle cx="{{h.cx}}" cy="{{h.cy}}" r="5.5" fill="#c98a12" stroke="#FFFFFF" stroke-width="2.5"></circle></svg><div aria-hidden="true" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-variant-numeric: tabular-nums"><span style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.1; letter-spacing: -0.02em; color: #694405">{{h.hm}}</span><span style="margin-top: 2px; font-size: 12px; line-height: 1.4; font-weight: 500; color: #64758a">{{h.s}}</span><span style="margin-top: 8px; font-size: 12px; line-height: 1.4; letter-spacing: 0.01em; color: #56657a">left of 48 hours</span></div></div>
@@ -212,8 +209,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 </div>
 <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid #dce3eb">
 <div style="font-size: 13px; font-weight: 600; color: #56657a">If the clock runs out</div>
-<div style="margin-top: 10px; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 10px; background: #FFFFFF; border: 1px solid #e93e39"><span class="al-pulse" style="flex: none; width: 10px; height: 10px; border-radius: 50%; background: #e93e39"></span><span style="font-size: 14.5px; font-weight: 600; color: #a3201c">Urgent SLA breach</span></div>
-<p style="margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: #56657a">Amagi checks every 15 minutes. A missed review escalates automatically and notifies the next level.</p>
+<div style="margin-top: 10px; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 10px; background: #FFFFFF; border: 1px solid #e93e39"><span class="al-pulse" style="flex: none; width: 10px; height: 10px; border-radius: 50%; background: #e93e39"></span><span style="font-size: 14.5px; font-weight: 600; color: #a3201c">Urgent review overdue</span></div>
+<p style="margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: #56657a">Amagi checks every 15 minutes. A missed review is marked overdue and raises an alert to the same supervisor inside the platform. It doesn't send an email or text. If an Urgent review is missed while a client is in Pre-screen, the client also moves to Screening.</p>
 </div>
 </div>
 </div>
@@ -225,8 +222,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <section id="pathway" style="position: relative; background: #F4F8FC; border-top: 1px solid #dce3eb; border-bottom: 1px solid #dce3eb"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P2b</span>Pathway</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 120px 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px">
-<h2 class="w-rise" style="margin: 0; flex: 1 1 600px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Six stages. Forward only. Nobody has to remember what's next.</h2>
-<p style="margin: 0; flex: 0 1 440px; font-size: 18px; line-height: 1.6; color: #56657a">Each client has one status. It sets the form staff see, the alerts that watch them and what has to happen to move on. Every move records who and when.</p>
+<h2 class="w-rise" style="margin: 0; flex: 1 1 100%; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A"><span style="display: block">Six stages. Forward only.</span> <span style="display: block">Nobody has to remember what's next.</span></h2>
+<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #56657a">Each client has one status. It sets the form your team sees, the alerts that watch them, and what has to happen to move on. Every move records who and when.</p>
 </div>
 
 <div ref="{{pwRef}}" class="pw-rail" role="group" aria-label="Pathway stages" style="margin-top: 56px">
@@ -273,8 +270,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <section id="alerts" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P3</span>Alerts</span></sc-if><div aria-hidden="true" class="w-expand" style="position: absolute; inset: 0; background: #e3eefa"></div>
 <div style="position: relative; max-width: 1320px; margin: 0 auto; padding: 120px 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px">
-<h2 class="w-rise" style="margin: 0; flex: 1 1 560px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Alerts that won't be ignored.</h2>
-<p style="margin: 0; flex: 0 1 440px; font-size: 18px; line-height: 1.6; color: #2E3B4E">Amagi watches the calendar so nobody has to. Every alert says what clears it, and none can be closed without someone writing down what they did.</p>
+<h2 class="w-rise" style="margin: 0; flex: 1 1 100%; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Alerts that need an answer.</h2>
+<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #2E3B4E">Amagi watches the calendar so nobody has to. Every alert says what clears it, and none can be closed without someone writing down what they did.</p>
 </div>
 <div role="list" style="margin: 56px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px">
 <sc-for list="{{alerts}}" as="a" hint-placeholder-count="6">
@@ -298,11 +295,11 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <section id="roles" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P4</span>One client, every role</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 120px 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px">
-<h2 class="w-rise" style="margin: 0; flex: 1 1 560px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">One client. Every role sees what it needs.</h2>
-<p style="margin: 0; flex: 0 1 440px; font-size: 18px; line-height: 1.6; color: #56657a">And nothing it shouldn't. Pick a role to see CLI-4F2A through their eyes.</p>
+<h2 class="w-rise" style="margin: 0; flex: 1 1 100%; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">One client. Every role sees what it needs.</h2>
+<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #56657a">And nothing it shouldn't. Pick a role to see CLI-4F2A through their eyes.</p>
 </div>
 <div role="group" aria-label="Choose a role" style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px">
-<sc-for list="{{roles}}" as="r" hint-placeholder-count="4">
+<sc-for list="{{roles}}" as="r" hint-placeholder-count="3">
 <button type="button" onClick="{{r.pick}}" aria-pressed="{{r.pressed}}" style="font: inherit; font-size: 15px; font-weight: 600; min-height: 44px; padding: 0 18px; border-radius: 6px; cursor: pointer; transition: background .3s, color .3s; {{r.style}}">{{r.name}}</button>
 </sc-for>
 </div>
@@ -311,18 +308,17 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <div style="font-size: 14px; font-weight: 600; color: {{accent}}">{{role.name}}</div>
 <p style="margin: 8px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; letter-spacing: -0.02em; color: #00407A">{{role.line}}</p>
 <p style="margin: 16px 0 0; font-size: 16px; line-height: 1.6; color: #2E3B4E">{{role.detail}}</p>
-<p style="margin: 20px 0 0; font-size: 14px; line-height: 1.6; color: #56657a">Tenant admins manage accounts and see no clinical data at all. Each organisation sees only its own clients.</p>
+<p style="margin: 20px 0 0; font-size: 14px; line-height: 1.6; color: #56657a">Administrators manage accounts and see no clinical data at all. Amagi is designed so that each organisation sees only its own data.</p>
 </div>
 <div style="border: 1px solid #dce3eb; border-radius: 16px; padding: 20px; background: #FFFFFF; box-shadow: 0 30px 60px -40px rgba(0,64,122,.5)">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 4px 4px 16px"><span style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 20px; color: #00407A">CLI-4F2A</span><span style="font-size: 13px; color: #56657a">Viewing as {{role.name}}</span></div>
 <div style="display: grid; gap: 10px">
 <sc-for list="{{panels}}" as="p" hint-placeholder-count="4">
 <div class="{{p.cls}}">
-<div class="rl-body">
+<div>
 <div style="display: flex; justify-content: space-between; gap: 10px; font-size: 13px; font-weight: 600; color: #56657a"><span>{{p.title}}</span><span style="color: {{accent}}">{{p.tag}}</span></div>
 <div style="margin-top: 6px; font-size: 15px; line-height: 1.45; color: #00407A">{{p.body}}</div>
 </div>
-<div class="rl-veil" aria-hidden="{{p.veilHidden}}"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="6" width="10" height="7" rx="1.5" fill="#2E3B4E"></rect><path d="M4.5 6V4.5a2.5 2.5 0 0 1 5 0V6" fill="none" stroke="#2E3B4E" stroke-width="1.6"></path></svg>{{p.veil}}</div>
 </div>
 </sc-for>
 </div>
@@ -334,10 +330,10 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 
 <!-- P5 MEDICATION SAFETY -->
 <section id="medication" style="position: relative; background: #00407A; color: #FFFFFF"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P5</span>Medication safety</span></sc-if>
-<div style="max-width: 1320px; margin: 0 auto; padding: 120px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 48px 80px; align-items: center">
+<div style="max-width: 1320px; margin: 0 auto; padding: 120px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 48px 80px; align-items: center">
 <div>
-<h2 class="w-rise" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #FFFFFF">The diagnosis goes in. The safety check runs at once.</h2>
-<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.6; color: #dceafb">When a GP records dementia with Lewy bodies or Parkinson's disease dementia from the memory clinic letter, Amagi checks the client's medicines straight away. A conventional antipsychotic raises an urgent alert. An atypical one raises an advisory alert for specialist review.</p>
+<h2 class="w-rise" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(28px, 2.9vw, 41px); line-height: 1.1; letter-spacing: -0.03em; color: #FFFFFF"><span style="display: block">The diagnosis goes in.</span> <span style="display: block">The safety check runs at once.</span></h2>
+<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.6; color: #dceafb">When a GP records dementia with Lewy bodies or Parkinson's disease dementia from the memory clinic letter, Amagi checks the client's medicines straight away. A conventional antipsychotic raises an urgent alert. Several atypical antipsychotics raise an advisory alert for specialist review.</p>
 <p style="margin: 16px 0 0; font-size: 15px; line-height: 1.6; color: #dceafb">GPs confirm, reject or prescribe each medicine, and confirm they have checked it against the GP record. Amagi doesn't connect to GP systems in this version.</p>
 </div>
 <div ref="{{medRef}}" style="position: relative; background: #FFFFFF; color: #2E3B4E; border-radius: 16px; padding: 24px; box-shadow: 0 40px 80px -40px rgba(0,0,0,.6)">
@@ -367,15 +363,15 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <section id="signposting" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P6</span>Signposting</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 120px 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px">
-<h2 class="w-rise" style="margin: 0; flex: 1 1 560px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Five places to turn, while the family waits.</h2>
-<p style="margin: 0; flex: 0 1 440px; font-size: 18px; line-height: 1.6; color: #56657a">After every observation, Amagi recommends up to five services matched to the client, with local ones first.</p>
+<h2 class="w-rise" style="margin: 0; flex: 1 1 100%; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Five places to turn, while the family waits.</h2>
+<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #56657a">After every observation, Amagi recommends up to five services matched to the client, with services in the practice's own area first. Every service is reviewed and approved by Amagi before it can be recommended.</p>
 </div>
 <div ref="{{fanRef}}" class="{{fanCls}}" style="margin-top: 48px">
-<p class="sr">Illustrative example. From one observation about CLI-4F2A, Amagi recommends five services: a memory café, a carers' support group and day opportunities nearby, then a national dementia helpline and benefits advice.</p>
+<p class="sr">Illustrative example. From one observation about CLI-4F2A, Amagi recommends five services: a memory café, a carers' support group and day activities nearby, then a national dementia helpline and benefits and money advice.</p>
 <svg class="fn-lines" viewBox="0 0 1256 520" preserveAspectRatio="none" aria-hidden="true" width="100%" height="100%"><g stroke="#b7d0ec" stroke-width="2" fill="none" stroke-dasharray="4 6"><path d="M628 260 L298 90"></path><path d="M628 260 L958 90"></path><path d="M628 260 L268 370"></path><path d="M628 260 L988 370"></path><path d="M628 260 L628 460"></path></g></svg>
 <div class="fn-core" aria-hidden="true" style="background: {{accent}}; color: #FFFFFF; border-radius: 16px; padding: 20px; text-align: center; box-shadow: 0 30px 60px -30px rgba(0,64,122,.7)">
 <div style="font-size: 12.5px; font-weight: 600; color: #dceafb">Observation · CLI-4F2A</div>
-<div style="margin-top: 6px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 19px">Memory · Carer-reported</div>
+<div style="margin-top: 6px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 19px">Memory · Carer strain</div>
 <div style="margin-top: 4px; font-size: 13px; color: #dceafb">Postcode area matched</div>
 </div>
 <sc-for list="{{resources}}" as="r" hint-placeholder-count="5">
@@ -386,7 +382,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 </div>
 </sc-for>
 </div>
-<p style="margin: 20px 0 0; font-size: 13px; color: #64758a">Illustrative services. <span class="ish">[Ishtar: which services are in the library, and how should we name them?]</span></p>
+<p style="margin: 20px 0 0; font-size: 13px; color: #64758a">Illustrative services.</p>
 </div>
 </section>
 
@@ -395,7 +391,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <!-- P7 TRUST -->
 <section id="trust" style="position: relative; overflow: clip"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P7</span>Trust strip</span></sc-if><div aria-hidden="true" class="w-grid" style="position: absolute; inset: 0; background-image: linear-gradient(#dce3eb 1px, transparent 1px), linear-gradient(90deg, #dce3eb 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(ellipse 60% 70% at 50% 40%, #000 20%, transparent 75%); mask-image: radial-gradient(ellipse 60% 70% at 50% 40%, #000 20%, transparent 75%)"></div>
 <div style="position: relative; max-width: 1320px; margin: 0 auto; padding: 120px 32px">
-<h2 class="w-rise" style="margin: 0; max-width: 820px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Built to be trusted with the people you care for.</h2>
+<h2 class="w-rise" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Built to be trusted with the people you care for.</h2>
 <div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
 
 <div class="w-rise" style="background: #FFFFFF; border: 1px solid #dce3eb; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
@@ -410,8 +406,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <div aria-hidden="true" style="height: 110px; border-radius: 10px; background: #F4F8FC; padding: 14px 16px; display: grid; grid-template-columns: 44px 1fr; gap: 6px 10px; font-size: 13px; align-content: center">
 <strong style="color: {{accent}}">If</strong><span>two High ratings land within 30 days</span><strong style="color: {{accent}}">Then</strong><span>raise a red escalation</span>
 </div>
-<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 21px; color: #00407A">Rules clinicians signed off</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55">Built from NICE and NHS guidance and ratified by our Clinical Advisory Group of practising clinicians. A flag is only raised if it leads to an action.</p>
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 21px; color: #00407A">Clinician-reviewed rules</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Developed from published clinical guidance and reviewed by our Clinical Advisory Group of practising clinicians. A flag is only raised if it leads to an action.</p>
 </div>
 
 <div class="w-rise" style="background: #FFFFFF; border: 1px solid #dce3eb; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
@@ -419,7 +415,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <div class="tk" style="padding: 8px 16px; font-size: 12.5px; line-height: 2.1; font-variant-numeric: tabular-nums"><div><span style="color: #64758a">09:42</span> <span style="color: #00407A">Observation submitted · P. Mensah</span></div><div><span style="color: #64758a">09:42</span> <span style="color: #00407A">Priority derived: High</span></div><div><span style="color: #64758a">11:05</span> <span style="color: #00407A">Priority confirmed · J. Okafor</span></div><div><span style="color: #64758a">11:06</span> <span style="color: #00407A">Message sent to P. Mensah</span></div><div><span style="color: #64758a">14:20</span> <span style="color: #00407A">Status: Screening</span></div><div><span style="color: #64758a">14:31</span> <span style="color: #00407A">Alert response logged · J. Okafor</span></div><div><span style="color: #64758a">09:42</span> <span style="color: #00407A">Observation submitted · P. Mensah</span></div><div><span style="color: #64758a">09:42</span> <span style="color: #00407A">Priority derived: High</span></div><div><span style="color: #64758a">11:05</span> <span style="color: #00407A">Priority confirmed · J. Okafor</span></div><div><span style="color: #64758a">11:06</span> <span style="color: #00407A">Message sent to P. Mensah</span></div><div><span style="color: #64758a">14:20</span> <span style="color: #00407A">Status: Screening</span></div><div><span style="color: #64758a">14:31</span> <span style="color: #00407A">Alert response logged · J. Okafor</span></div></div>
 </div>
 <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 21px; color: #00407A">Every change recorded</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55">Observations can't be edited once submitted. Every status change, review and alert response records who and when.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">A submitted observation can't be edited or deleted. If something was wrong, staff submit a new one and the original stays on record. Every status change, review and alert response records who and when.</p>
 </div>
 
 <div class="w-rise" style="background: #FFFFFF; border: 1px solid #dce3eb; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
@@ -427,12 +423,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <span class="ps-a" style="position: absolute; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 30px; letter-spacing: 0.02em; color: {{accent}}">CLI-4F2A</span>
 <span class="ps-b" style="position: absolute; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 30px; letter-spacing: 0.02em; color: #00407A">CLI-9B71</span>
 </div>
-<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 21px; color: #00407A">Pseudonymised by default</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55">Clients are pseudonymised, and each organisation sees only its own data.</p>
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 21px; color: #00407A">Clients shown by a code</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Clients appear as a code such as CLI-4F2A across most of the product. Assigned staff can see the client's name. Amagi is designed so that each organisation sees only its own data.</p>
 </div>
 </div>
 <div style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; padding: 22px 26px; border-radius: 14px; background: #FFFFFF; border: 1px solid #dce3eb">
-<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #00407A"><strong>On the Class IIa Software as a Medical Device pathway.</strong> <span class="ish">[Ishtar: which regulatory steps should we list here?]</span></p>
+<p style="margin: 0; flex: 1 1 520px; font-size: 16px; line-height: 1.5; color: #00407A"><strong>Working towards NHS standards.</strong> The NHS Digital Technology Assessment Criteria (DTAC) and the clinical risk management standard DCB0129 are both in progress.</p>
 <a href="clinical-safety.html" style="font-weight: 600; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px">Read about clinical safety <span aria-hidden="true">→</span></a>
 </div>
 </div>
@@ -443,7 +439,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 <div style="position: relative; max-width: 1320px; margin: 0 auto; padding: 120px 32px 168px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px">
 <div style="flex: 1 1 560px">
 <h2 class="w-rise" style="margin: 0 0 16px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.5vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #FFFFFF">See one observation travel through Amagi, live.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #dceafb">We'll walk you through it with your own team's day in mind. <span class="ish">[Ishtar: what is the current pilot or co-design offer?]</span></p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #dceafb">We'll walk you through it with your practice group's day in mind.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="contact.html" style="text-decoration: none; background: #FFFFFF; color: #00407A; padding: 14px 22px; border-radius: 6px; font-weight: 600; font-size: 16px; min-height: 48px; display: inline-flex; align-items: center">Book a demo</a>
@@ -455,8 +451,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 
 <footer style="position: relative; border-top: 1px solid #e3e7ed"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P9</span>Footer</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 36px 32px 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 14px; color: #56657a">
-<span>© 2026 Amagi Health Ltd. <span class="us">[Tandem: company details]</span></span>
-<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 12px 24px"><a href="product.html" style="text-decoration: none; color: #56657a">Product</a><a href="clinical-safety.html" style="text-decoration: none; color: #56657a">Clinical safety</a><a href="about.html" style="text-decoration: none; color: #56657a">About</a><a href="contact.html" style="text-decoration: none; color: #56657a">Contact</a><a href="privacy.html" style="text-decoration: none; color: #56657a">Privacy</a><a href="accessibility.html" style="text-decoration: none; color: #56657a">Accessibility</a><a href="terms.html" style="text-decoration: none; color: #56657a">Terms</a></nav>
+<span>© 2026 Amagi Health Ltd. Registered in England No. 15274813. 86-90 Paul Street, London EC2A 4NE.</span>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 12px 24px"><a href="product.html" style="text-decoration: none; color: #56657a">Product</a><a href="clinical-safety.html" style="text-decoration: none; color: #56657a">Clinical safety</a><a href="about.html" style="text-decoration: none; color: #56657a">About</a><a href="contact.html" style="text-decoration: none; color: #56657a">Contact</a><a href="privacy.html" style="text-decoration: none; color: #56657a">Privacy</a><a href="terms.html" style="text-decoration: none; color: #56657a">Terms</a></nav>
 </div>
 </footer>
 
@@ -497,7 +493,7 @@ if (st.paused) return;
 const t = (st.t || 0) + 1;
 const next = { t };
 if (t % 3 === 0) next.alertIdx = ((st.alertIdx || 0) + 1) % 6;
-if (!st.locked && t % 5 === 0) next.role = ((st.role || 0) + 1) % 4;
+if (!st.locked && t % 5 === 0) next.role = ((st.role || 0) + 1) % 3;
 this.setState(next);
 }, 1000);
 }
@@ -520,7 +516,7 @@ const step = (n) => 'pj-step' + (hero >= n ? ' pj-on' : '');
 const fill = Math.max(0, Math.min(3, hero - 1)) / 3 * 100;
 const A = [
 ['Urgent', '#a3201c', '#e93e39', 'CLI-9B71', 'Amber pattern escalation', 'Two High observations within 30 days.', 'reviewed by J. Okafor'],
-['Advisory', '#694405', '#c98a12', 'CLI-2C08', 'Referral overdue', '14 days in referred with no memory clinic referral logged.', 'memory clinic referral logged'],
+['Advisory', '#694405', '#c98a12', 'CLI-2C08', 'Referral overdue', '14 days in Referred with no memory clinic referral logged.', 'memory clinic referral logged'],
 ['Advisory', '#694405', '#c98a12', 'CLI-3030', 'Appointment chase', '8 weeks since referral and no appointment date yet.', 'appointment date recorded'],
 ['Advisory', '#694405', '#c98a12', 'CLI-WAIT3', 'Carer strain spike', 'Carer strain up by 2 within 30 days.', 'carer offered support'],
 ['Routine', '#255927', '#3c8a3f', 'CLI-4F2A', 'Waiting period check-in 1', '30 days since referral. Complete the unmet-need check-in.', 'unmet-need check-in completed'],
@@ -529,10 +525,9 @@ const A = [
 const ai = st.alertIdx || 0;
 const alerts = A.map((a, i) => ({ kind: a[0], tone: a[1], dot: a[2], client: a[3], name: a[4], when: a[5], log: 'Response logged: ' + a[6], cls: 'al-card' + (i === ai ? ' al-live' : '') }));
 const R = [
-['Care worker', 'Writes down what they notice, and never makes the clinical call alone.', 'Logs observations and check-ins and can suggest medicines for a GP to review. The rules set the rating; a supervisor checks it.', ['act', 'see', 'act', 'see']],
-['Supervisor', 'Confirms or overrides every rating, against the clock.', 'Works the review queue, gives a reason for every override, messages staff, logs the memory clinic referral and can refer a client to social prescribing.', ['see', 'act', 'see', 'act']],
-['GP', 'Records the diagnosis and keeps the medicines safe.', 'Records the outcome from the memory clinic letter, confirms, rejects or prescribes medicines, and sees clinical alerts along with any override and its reason.', ['see', 'see', 'act', 'see']],
-['Social prescriber', 'Supports the family without ever seeing clinical notes.', 'Sees the referral reason and its status, and logs their own psychosocial visits. Clinical observations, ratings, diagnoses and medicines stay hidden. [Tandem: social prescribing is live by launch]', ['hide', 'hide', 'hide', 'act']]
+['Care worker', 'Writes down what they notice, and never makes the clinical call alone.', 'Care coordinators, health care assistants and nurses log observations and check-ins, and can suggest medicines for a GP to review. The rules set the rating; a supervisor checks it.', ['act', 'see', 'act', 'see']],
+['Supervisor', 'Confirms or overrides every rating, against the clock.', 'Works the review queue, gives a reason for every override, messages staff and logs the memory clinic referral.', ['see', 'act', 'see', 'act']],
+['GP', 'Records the diagnosis and keeps the medicines safe.', 'Records the outcome from the memory clinic letter, confirms, rejects or prescribes medicines, and sees clinical alerts along with any override and its reason.', ['see', 'see', 'act', 'see']]
 ];
 const ri = st.role || 0;
 const roles = R.map((r, i) => ({ name: r[0], pressed: i === ri ? 'true' : 'false', pick: () => this.setState({ role: i, locked: true }), style: i === ri ? 'background: ' + accent + '; color: #FFFFFF; border: 1px solid ' + accent : 'background: #FFFFFF; color: #00407A; border: 1px solid #a9b5c3' }));
@@ -540,16 +535,16 @@ const P = [
 ['Observations', 'Memory problems often, disorientation occasionally. “Asked about lunch three times before 10am.”'],
 ['Priority and review', 'Derived High. Confirmed by J. Okafor. Override reasons kept with the record.'],
 ['Diagnosis and medicines', 'Awaiting memory clinic. Donepezil suggested, waiting for GP review.'],
-['Referral status', 'Referred to social prescribing: first contact made.']
+['Referral status', 'Memory clinic referral logged. Waiting for an appointment date.']
 ];
 const vis = R[ri][3];
-const panels = P.map((p, i) => ({ title: p[0], body: p[1], tag: vis[i] === 'act' ? 'Acts here' : '', veil: 'Hidden from social prescribers', veilHidden: vis[i] === 'hide' ? 'false' : 'true', cls: 'rl-panel' + (vis[i] === 'act' ? ' rl-act' : '') + (vis[i] === 'hide' ? ' rl-hide' : '') }));
+const panels = P.map((p, i) => ({ title: p[0], body: p[1], tag: vis[i] === 'act' ? 'Acts here' : '', cls: 'rl-panel' + (vis[i] === 'act' ? ' rl-act' : '') }));
 const PERSON = 'background: #005baa; color: #FFFFFF', AUTO = 'background: #e3eefa; color: #00427c', END = 'background: #eef2f6; color: #2E3B4E';
 const W = [
-['Pre-screen', 'Care staff log what they notice on the pre-diagnosis form, and the rules rate every observation.', [['Review deadlines: 4 hours for Urgent, 48 hours for High', '#e93e39'], ['Amber pattern escalation', '#c98a12'], ['Carer strain alerts', '#c98a12']], 'A person', PERSON, 'A supervisor confirms a Red, or raises a rating to Red. If a Red sits unreviewed past 4 hours, screening opens anyway.', 'Supervisor confirms a Red'],
-['Screening', "A trained staff member records the result of a screening tool given in person. Amagi records the result; it doesn't score the test. [Ishtar: which screening tools are in use?]", [['Only staff certified for a tool can record its result', '#005baa'], ['A borderline score asks for clinical judgement first', '#c98a12']], 'Automatic', AUTO, "A score past the tool's referral threshold, or a clinical judgement flag, moves the client on by itself.", 'Score past the threshold'],
+['Pre-screen', 'Practice staff log what they notice on the pre-diagnosis form, and the rules rate every observation.', [['Review deadlines: 4 hours for Urgent, 48 hours for High', '#e93e39'], ['Amber pattern escalation', '#c98a12'], ['Carer strain alerts', '#c98a12']], 'A person', PERSON, 'A supervisor confirms a Red, or raises a rating to Red. If a Red sits unreviewed past 4 hours, screening opens anyway.', 'Supervisor confirms a Red'],
+['Screening', "A trained staff member records the result of a screening tool given in person. Amagi records the result; it doesn't score the test.", [['Only staff certified for a tool can record its result', '#005baa'], ['A borderline score asks for clinical judgement first', '#c98a12']], 'Automatic', AUTO, "A score past the tool's referral threshold, or a clinical judgement flag, moves the client on by itself.", 'Score past the threshold'],
 ['Referred', 'The client needs a memory clinic referral, and Amagi keeps asking until it is logged.', [['Referral overdue at 14 days', '#c98a12']], 'A person', PERSON, 'A supervisor or GP logs the memory clinic referral. Its date starts the waiting clock.', 'Referral logged'],
-['Waiting', 'The wait for an assessment, held rather than forgotten.', [['Check-ins at 30 and 90 days', '#3c8a3f'], ['Appointment chase at 8 weeks with no date', '#c98a12'], ['Two or more changes at a check-in notify the GP', '#c98a12']], 'A person', PERSON, 'The GP records the diagnosis from the memory clinic letter.', 'GP records the diagnosis'],
+['Waiting', "Amagi tracks the wait for a memory clinic appointment and prompts your team to chase it. It doesn't assume a clinic's waiting time, which depends on the local referral pathway.", [['Check-ins at 30 and 90 days', '#3c8a3f'], ['Appointment chase at 8 weeks with no date', '#c98a12'], ['Two or more changes at a check-in notify the GP', '#c98a12']], 'A person', PERSON, 'The GP records the diagnosis from the memory clinic letter.', 'GP records the diagnosis'],
 ['Diagnosed', 'Observations switch to the post-diagnosis form.', [['Lewy body medicine check the moment the diagnosis is recorded', '#e93e39'], ['Annual review warning 8 weeks ahead', '#3c8a3f']], 'A person', PERSON, 'A supervisor discharges the client, with a written reason.', 'Discharged with a reason'],
 ['Discharged', 'The pathway is closed, and the reason stays on the record.', [['The full history stays on the record', '#64758a']], 'Closed', END, 'Nothing. The pathway only moves forward.', 'Pathway closed']
 ];
@@ -565,7 +560,7 @@ const bad = i === 2 && done;
 return { name: m[0], cls2: m[1], state: !done ? 'Checking…' : (bad ? 'Contraindicated' : 'No conflict'), tone: bad ? '#a3201c' : (done ? '#255927' : '#64758a'), cls: 'md-row' + (done && !bad ? ' md-ok' : '') + (bad ? ' md-bad' : '') };
 });
 const med = { dx: md >= 1 ? 'Dementia with Lewy bodies' : 'Select diagnosis…', dxBorder: md >= 1 ? accent : '#dce3eb', rows, flagCls: 'md-flag' + (md >= 5 ? ' md-show' : '') };
-const S = [['Local', 'Memory café', 'Near the client'], ['Local', "Carers' support group", 'Near the client'], ['Local', 'Day opportunities', 'Near the client'], ['National', 'Dementia helpline', 'Available anywhere'], ['National', 'Benefits and money advice', 'Available anywhere']];
+const S = [['Local', 'Memory café', 'Near the client'], ['Local', "Carers' support group", 'Near the client'], ['Local', 'Day activities', 'Near the client'], ['National', 'Dementia helpline', 'Available anywhere'], ['National', 'Benefits and money advice', 'Available anywhere']];
 const resources = S.map((r, i) => ({ reach: r[0], name: r[1], why: r[2], n: i + 1, badge: r[0] === 'Local' ? 'background: #e3eefa; color: #00427c' : 'background: #eef2f6; color: #2E3B4E', cls: 'fn-card fn-c' + i }));
 return {
 accent, labels: this.props.labels ?? true,
@@ -583,5 +578,5 @@ resources, fanCls: 'fn' + (st.fan ? ' fn-play' : '')
 dcBoot(Component, {"labels": false, "accent": "#005baa"});
 }
 </script>
-<div class="mk-key" aria-hidden="true"><span class="ish">Ishtar</span> over to you &nbsp; <span class="us">Tandem</span> we'll fill these in</div></body>
+</body>
 </html>
