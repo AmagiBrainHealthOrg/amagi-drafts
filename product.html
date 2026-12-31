@@ -96,6 +96,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3903f;outline-offset:3p
 }
 }
 h1,h2,h3{text-wrap:balance}
+@media (max-width:640px){html{scroll-padding-top:72px}}
 </style>
 
 </head>
@@ -124,13 +125,13 @@ h1,h2,h3{text-wrap:balance}
 <p style="margin: 0 0 20px; font-size: 15px; font-weight: 600; color: {{accent}}">For GP practice groups</p>
 <h1 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(40px, 6.2vw, 92px); line-height: 1; letter-spacing: -0.04em; color: #00407A">From a concern in the practice to a decision on the record.</h1>
 <div style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 48px">
-<p style="margin: 0; flex: 1 1 520px; max-width: 720px; font-size: 19px; line-height: 1.6; color: #56657a">Amagi helps practice groups spot, review and follow up memory and brain-health concerns the same way at every site. Your team records what they notice. Amagi rates it, puts it in front of a named supervisor against a deadline, and makes sure something happens next.</p>
+<p style="margin: 0; flex: 1 1 520px; max-width: 720px; font-size: 19px; line-height: 1.6; color: #56657a">Amagi helps practice groups spot, review and follow up memory and brain-health concerns the same way at every site. Your team records what they notice. Amagi rates it, puts it in front of a named supervisor against a deadline, and prompts the next step.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="contact.html" style="text-decoration: none; background: {{accent}}; color: #FFFFFF; padding: 14px 22px; border-radius: 6px; font-weight: 600; font-size: 16px; min-height: 48px; display: inline-flex; align-items: center">Book a demo</a>
 <a href="#pathway" style="text-decoration: none; color: #00407A; border: 1px solid #a9b5c3; padding: 14px 22px; border-radius: 6px; font-weight: 500; font-size: 16px; min-height: 48px; display: inline-flex; align-items: center">See the pathway</a>
 </div>
 </div>
-<ul style="margin: 32px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px 36px; font-size: 16px; color: #2E3B4E"><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>One pathway across every practice in your group</li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>Review deadlines that raise an alert if they are missed</li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>A record of who did what, and when</li></ul>
+<ul style="margin: 32px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px 36px; font-size: 16px; color: #2E3B4E"><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>The same pathway, deadlines and record at each practice</li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>Review deadlines that raise an alert if they are missed</li><li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: {{accent}}; font-weight: 700">✓</span>A record of who did what, and when</li></ul>
 </div>
 
 <div style="background: linear-gradient(#FFFFFF 0, #FFFFFF 40px, #F4F8FC 40px); margin-top: 64px">
@@ -294,8 +295,8 @@ h1,h2,h3{text-wrap:balance}
 <section id="roles" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">P4</span>One client, every role</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 120px 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px">
-<h2 class="w-rise" style="margin: 0; flex: 1 1 100%; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">One client. Every role sees what it needs.</h2>
-<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #56657a">And nothing it shouldn't. Pick a role to see CLI-4F2A through their eyes.</p>
+<h2 class="w-rise" style="margin: 0; flex: 1 1 100%; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">One client, every role.</h2>
+<p style="margin: 0; flex: 1 1 100%; max-width: 820px; font-size: 18px; line-height: 1.6; color: #56657a">Each role sees what it needs for its job. Pick a role to see CLI-4F2A through their eyes.</p>
 </div>
 <div role="group" aria-label="Choose a role" style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px">
 <sc-for list="{{roles}}" as="r" hint-placeholder-count="3">
@@ -333,7 +334,7 @@ h1,h2,h3{text-wrap:balance}
 <div>
 <h2 class="w-rise" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(28px, 2.9vw, 41px); line-height: 1.1; letter-spacing: -0.03em; color: #FFFFFF"><span style="display: block">The diagnosis goes in.</span> <span style="display: block">The safety check runs at once.</span></h2>
 <p style="margin: 24px 0 0; font-size: 18px; line-height: 1.6; color: #dceafb">When a GP records dementia with Lewy bodies or Parkinson's disease dementia from the memory clinic letter, Amagi checks the client's medicines straight away. A conventional antipsychotic raises an urgent alert. Several atypical antipsychotics raise an advisory alert for specialist review.</p>
-<p style="margin: 16px 0 0; font-size: 15px; line-height: 1.6; color: #dceafb">GPs confirm, reject or prescribe each medicine, and confirm they have checked it against the GP record. Amagi doesn't connect to GP systems in this version.</p>
+<p style="margin: 16px 0 0; font-size: 15px; line-height: 1.6; color: #dceafb">GPs confirm or reject each medicine, or add a new one, and confirm they have checked it against the GP record. Amagi doesn't connect to GP systems in this version.</p>
 </div>
 <div ref="{{medRef}}" style="position: relative; background: #FFFFFF; color: #2E3B4E; border-radius: 16px; padding: 24px; box-shadow: 0 40px 80px -40px rgba(0,0,0,.6)">
 <p class="sr">Illustrative example. A GP records a diagnosis of dementia with Lewy bodies for CLI-WAIT1. Amagi checks the active medicines: donepezil and amlodipine pass, haloperidol, a conventional antipsychotic, is caught, and an urgent alert is raised.</p>
@@ -427,7 +428,7 @@ h1,h2,h3{text-wrap:balance}
 </div>
 </div>
 <div style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; padding: 22px 26px; border-radius: 14px; background: #FFFFFF; border: 1px solid #dce3eb">
-<p style="margin: 0; flex: 1 1 520px; font-size: 16px; line-height: 1.5; color: #00407A"><strong>Working towards NHS standards.</strong> The NHS Digital Technology Assessment Criteria (DTAC) and the clinical risk management standard DCB0129 are both in progress.</p>
+<div style="flex: 1 1 520px; font-size: 16px; line-height: 1.5; color: #00407A"><p style="margin: 0"><strong>Working towards NHS standards.</strong> The NHS Digital Technology Assessment Criteria (DTAC) and the clinical risk management standard DCB0129 are both in progress.</p><p style="margin: 10px 0 0">Group-level reporting is on our roadmap. Founding practice groups shape what we build next.</p></div>
 <a href="clinical-safety.html" style="font-weight: 600; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px">Read about clinical safety <span aria-hidden="true">→</span></a>
 </div>
 </div>
@@ -526,7 +527,7 @@ const alerts = A.map((a, i) => ({ kind: a[0], tone: a[1], dot: a[2], client: a[3
 const R = [
 ['Care worker', 'Writes down what they notice, and never makes the clinical call alone.', 'Care coordinators, health care assistants and nurses log observations and check-ins, and can suggest medicines for a GP to review. The rules set the rating; a supervisor checks it.', ['act', 'see', 'act', 'see']],
 ['Supervisor', 'Confirms or overrides every rating, against the clock.', 'Works the review queue, gives a reason for every override, messages staff and logs the memory clinic referral.', ['see', 'act', 'see', 'act']],
-['GP', 'Records the diagnosis and keeps the medicines safe.', 'Records the outcome from the memory clinic letter, confirms, rejects or prescribes medicines, and sees clinical alerts along with any override and its reason.', ['see', 'see', 'act', 'see']]
+['GP', 'Records the diagnosis and keeps the medicines safe.', 'Records the outcome from the memory clinic letter, confirms or rejects each medicine or adds a new one, and sees clinical alerts along with any override and its reason.', ['see', 'see', 'act', 'see']]
 ];
 const ri = st.role || 0;
 const roles = R.map((r, i) => ({ name: r[0], pressed: i === ri ? 'true' : 'false', pick: () => this.setState({ role: i, locked: true }), style: i === ri ? 'background: ' + accent + '; color: #FFFFFF; border: 1px solid ' + accent : 'background: #FFFFFF; color: #00407A; border: 1px solid #a9b5c3' }));

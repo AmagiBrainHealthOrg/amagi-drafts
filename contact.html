@@ -12,13 +12,25 @@ body{margin:0;background:#FFFFFF}
 a{color:#005baa}a:hover{color:#00427c}
 *{box-sizing:border-box}
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f3903f;outline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #f3903f;outline-offset:3px}
 .fld{display:grid;gap:6px;min-width:0}
 .fld label{font-size:14px;font-weight:600;color:#00407A}
 .fld input,.fld select,.fld textarea{width:100%;min-width:0;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #a9b5c3;border-radius:8px;background:#FFFFFF;color:#2E3B4E;min-height:48px}
 .fld-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;align-items:start}
 .fld textarea{min-height:110px;resize:vertical}
 .fld .hint{font-size:13px;color:#56657a}
+.fld .opt{font-weight:400;color:#56657a}
+.fld select{appearance:none;-webkit-appearance:none;padding-right:42px;text-overflow:ellipsis;cursor:pointer;background:#FFFFFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%2300407A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5'/%3E%3C/svg%3E") no-repeat right 15px center}
+fieldset.fld{margin:0;padding:0;border:0}
+.fld legend{padding:0;margin-bottom:6px;font-size:14px;font-weight:600;color:#00407A}
+.fld .yn{display:flex;gap:24px;min-height:48px;align-items:center}
+.fld .yn label{display:flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:400;color:#2E3B4E;cursor:pointer}
+.fld .yn input{width:22px;height:22px;min-height:0;margin:0;padding:0;accent-color:#005baa}
+.more summary{padding:12px 0;font-weight:600;color:#005baa;cursor:pointer}
+.more ul{margin:8px 0 0;padding-left:20px;display:grid;gap:6px}
+.more h4{margin:16px 0 0;font-size:15px;color:#00407A}
+html{scroll-padding-top:100px}
+@media (max-width:640px){html{scroll-padding-top:176px}}
 .nx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;position:relative}
 .nx-line{position:absolute;left:16.6%;right:16.6%;top:27px;height:3px;background:#dce3eb;border-radius:2px}
 .nx-fill{height:3px;border-radius:2px;background:#005baa;transition:width .9s cubic-bezier(.6,0,.3,1)}
@@ -81,11 +93,24 @@ h1,h2,h3{text-wrap:balance}
 </ul>
 <p style="margin: 28px 0 0; max-width: 520px; font-size: 16px; line-height: 1.6; color: #56657a">We're working with a small number of founding practice groups. Book a demo to find out more.</p>
 </div>
-<form class="w-rise" aria-labelledby="demo-title" style="background: #FFFFFF; border: 1px solid #dce3eb; border-radius: 16px; padding: clamp(22px, 3vw, 36px); display: grid; gap: 18px; box-shadow: 0 40px 80px -48px rgba(0,64,122,.55)">
+<form id="demo-form" class="w-rise" aria-labelledby="demo-title" style="background: #FFFFFF; border: 1px solid #dce3eb; border-radius: 16px; padding: clamp(22px, 3vw, 36px); display: grid; gap: 18px; box-shadow: 0 40px 80px -48px rgba(0,64,122,.55)">
 <h2 id="demo-title" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px; color: #00407A">Request a demo</h2>
-<div class="fld-2"><div class="fld"><label for="d-name">Full name</label><input id="d-name" name="d-name" type="text" required aria-required="true" autocomplete="name"></div><div class="fld"><label for="d-email">Work email</label><input id="d-email" name="d-email" type="email" required aria-required="true" autocomplete="email"></div></div><div class="fld-2"><div class="fld"><label for="d-org">Practice or group</label><input id="d-org" name="d-org" type="text" required aria-required="true" autocomplete="organization"></div><div class="fld"><label for="d-role">Your role</label><input id="d-role" name="d-role" type="text" required aria-required="true" autocomplete="organization-title"></div></div><div class="fld-2"><div class="fld"><label for="d-ods">ODS code <span style="font-weight: 400; color: #56657a">(optional)</span></label><input id="d-ods" name="d-ods" type="text" aria-describedby="d-ods-hint"><span class="hint" id="d-ods-hint">The NHS organisation code for your practice.</span></div><div class="fld"><label for="d-system">Clinical system <span style="font-weight: 400; color: #56657a">(optional)</span></label><input id="d-system" name="d-system" type="text" aria-describedby="d-system-hint"><span class="hint" id="d-system-hint">For example, EMIS Web or SystmOne.</span></div></div><div class="fld"><label for="d-size">List size or number of sites <span style="font-weight: 400; color: #56657a">(optional)</span></label><input id="d-size" name="d-size" type="text"></div><div class="fld"><label for="d-phone">Phone <span style="font-weight: 400; color: #56657a">(optional)</span></label><input id="d-phone" name="d-phone" type="tel" autocomplete="tel"></div><div class="fld"><label for="d-lead">Named clinical lead <span style="font-weight: 400; color: #56657a">(optional)</span></label><input id="d-lead" name="d-lead" type="text" aria-describedby="d-lead-hint"><span class="hint" id="d-lead-hint">If this is a colleague, please let them know you've given us their name.</span></div><div class="fld"><label for="d-msg">What would you most like to see? <span style="font-weight: 400; color: #56657a">(optional)</span></label><span class="hint" id="d-msg-hint">For example, how reviews work, or what a GP sees. Please don't include any patient details.</span><textarea id="d-msg" name="d-msg" aria-describedby="d-msg-hint"></textarea></div>
-<div style="display: flex; gap: 10px; align-items: flex-start"><input id="d-consent" name="d-consent" type="checkbox" required aria-required="true" style="width: 22px; height: 22px; margin: 2px 0 0; flex: none"><label for="d-consent" style="font-size: 14px; line-height: 1.5">Amagi can contact me about this request. See our <a href="privacy.html">privacy notice</a>.</label></div>
-<button type="button" style="font: inherit; font-size: 16px; font-weight: 600; min-height: 52px; border: none; border-radius: 6px; background: {{accent}}; color: #FFFFFF; cursor: pointer">Request a demo</button>
+<div class="fld-2"><div class="fld"><label for="d-name">Full name</label><input id="d-name" name="d-name" type="text" required aria-required="true" autocomplete="name"></div><div class="fld"><label for="d-email">Work email</label><input id="d-email" name="d-email" type="email" required aria-required="true" autocomplete="email"></div></div>
+<div class="fld"><label for="d-org">Practice or organisation</label><input id="d-org" name="d-org" type="text" required aria-required="true" autocomplete="organization"></div>
+<div class="fld"><label for="d-role">Your role</label><select id="d-role" name="d-role" required aria-required="true"><option value="">Choose your role</option><option>GP partner</option><option>Practice manager</option><option>Primary care network (PCN) or federation lead</option><option>Integrated care board (ICB) or digital lead</option><option>Clinical safety or information governance lead</option><option>Care home manager</option><option>Other</option></select></div>
+<div class="fld"><label for="d-type">Type of organisation <span class="opt">(optional)</span></label><select id="d-type" name="d-type"><option value="">Choose one</option><option>GP practice</option><option>Primary care network (PCN) or federation</option><option>Care home</option><option>Integrated care board (ICB)</option><option>Other</option></select></div>
+<div class="fld"><label for="d-interest">What are you interested in? <span class="opt">(optional)</span></label><select id="d-interest" name="d-interest"><option value="">Choose one</option><option>A demo of the software</option><option>A 60-day pathway sprint</option><option>Becoming a founding practice group</option><option>Just learning</option></select></div>
+<div class="fld"><label for="d-msg">What would you most like to see? <span class="opt">(optional)</span></label><span class="hint" id="d-msg-hint">For example, how reviews work, or what a GP sees. Please don't include any patient details.</span><textarea id="d-msg" name="d-msg" aria-describedby="d-msg-hint"></textarea></div>
+<details class="more"><summary>Add more details (optional)</summary>
+<div style="display: grid; gap: 18px; padding-top: 8px">
+<div class="fld-2"><div class="fld"><label for="d-phone">Phone</label><input id="d-phone" name="d-phone" type="tel" autocomplete="tel"></div><div class="fld"><label for="d-ods">ODS code</label><input id="d-ods" name="d-ods" type="text" aria-describedby="d-ods-hint"><span class="hint" id="d-ods-hint">The NHS organisation code for your practice.</span></div></div>
+<div class="fld-2"><div class="fld"><label for="d-practices">Number of practices</label><input id="d-practices" name="d-practices" type="text" inputmode="numeric"></div><div class="fld"><label for="d-list">Registered list size</label><input id="d-list" name="d-list" type="text" inputmode="numeric"></div></div>
+<div class="fld-2"><div class="fld"><label for="d-system">Clinical system</label><select id="d-system" name="d-system"><option value="">Choose one</option><option>EMIS Web</option><option>SystmOne</option><option>Other</option><option>Not sure</option></select></div><fieldset class="fld"><legend>Will a clinical lead join?</legend><div class="yn"><label><input type="radio" name="d-clinical" value="Yes">Yes</label><label><input type="radio" name="d-clinical" value="No">No</label></div></fieldset></div>
+<div class="fld"><label for="d-approver">Who would need to approve a tool like this?</label><input id="d-approver" name="d-approver" type="text" aria-describedby="d-approver-hint"><span class="hint" id="d-approver-hint">A job title is enough. Please don't give anyone's name.</span></div>
+<div class="fld"><label for="d-heard">How did you hear about us?</label><input id="d-heard" name="d-heard" type="text"></div>
+</div></details>
+<p style="margin: 0; font-size: 14px; line-height: 1.5">We'll use your details to reply to this request. See our <a href="privacy.html">privacy notice</a>.</p>
+<button type="button" style="font: inherit; font-size: 16px; font-weight: 600; min-height: 52px; border: none; border-radius: 6px; background: {{accent}}; color: #FFFFFF; cursor: pointer">Send request</button>
 </form>
 </div>
 </section>
@@ -104,6 +129,17 @@ h1,h2,h3{text-wrap:balance}
 <div>
 <h2 class="w-rise" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 3.8vw, 54px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A"><span style="display: block">Not ready for a demo?</span> <span style="display: block">Just say hello.</span></h2>
 <div style="margin-top: 32px; display: grid; gap: 16px">
+<div style="padding: 22px; border-radius: 12px; border: 1px solid #dce3eb; font-size: 15px; line-height: 1.55">
+<h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 21px; line-height: 1.25; color: #00407A"><span style="display: block">Not ready for software?</span> <span style="display: block">Start with a 60-day dementia pathway sprint.</span></h3>
+<p style="margin: 10px 0 0">A fixed-fee review of how memory concerns move through your practices or care home, from first concern to referral, diagnosis and annual review. We work with your team to find where things stall, and leave you with a plan.</p>
+<details class="more" style="margin-top: 6px"><summary>What's involved</summary>
+<div style="padding-bottom: 12px"><h4>What you get</h4><ul><li>Two short workshops with your staff</li><li>A map of your current pathway, with the gaps marked</li><li>Ten prioritised actions, ranked by effort and impact</li><li>Draft checklists and templates your clinicians can adapt</li><li>A 30-day check-in and a 60-day read-out</li></ul>
+<h4>What we need from you</h4><ul><li>A named lead (about 30 minutes a week) and 15 to 20 hours of team time across the 60 days</li><li>An aggregate report from your own systems. We don't need or accept patient-level data</li></ul>
+<h4>What it isn't</h4><ul><li>Clinical advice, software installation, or a promise about outcomes or funding</li></ul></div>
+</details>
+<p style="margin: 6px 0 0; font-weight: 600; color: #00407A">Fixed fee, agreed after a short call.</p>
+<button type="button" onClick="{{askSprint}}" style="margin-top: 14px; font: inherit; font-size: 16px; font-weight: 600; min-height: 48px; padding: 0 22px; border: 1px solid {{accent}}; border-radius: 6px; background: #FFFFFF; color: {{accent}}; cursor: pointer">Ask about a pathway sprint</button>
+</div>
 <div style="padding: 20px 22px; border-radius: 12px; background: #F4F8FC"><div style="font-size: 13px; font-weight: 600; color: #56657a">Email</div><a href="mailto:info@amagibrainhealth.org" style="display: inline-block; margin-top: 4px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 20px; text-decoration: none">info@amagibrainhealth.org</a></div>
 <div style="padding: 20px 22px; border-radius: 12px; background: #F4F8FC"><div style="font-size: 13px; font-weight: 600; color: #56657a">Post</div><address style="margin-top: 4px; font-style: normal; font-size: 16px; line-height: 1.6; color: #00407A">Amagi Health Ltd<br>86-90 Paul Street<br>London EC2A 4NE</address></div>
 <div style="padding: 20px 22px; border-radius: 12px; border: 1px solid #dce3eb"><div style="font-size: 13px; font-weight: 600; color: #56657a">Looking for our Caribbean work?</div><a href="https://amagisummit.org" style="display: inline-block; margin-top: 4px; font-weight: 600; text-decoration: none">The Caribbean Brain Health Summit →</a></div>
@@ -132,6 +168,13 @@ h1,h2,h3{text-wrap:balance}
 
 class Component extends DCLogic {
 nxRef = (el) => { this.nxEl = el; };
+askSprint = () => {
+const s = document.getElementById('d-interest');
+s.value = 'A 60-day pathway sprint';
+document.getElementById('demo-form').scrollIntoView();
+s.focus({ preventScroll: true });
+if (s.getBoundingClientRect().bottom > window.innerHeight) s.scrollIntoView({ block: 'center' });
+};
 reduced() { return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
 watch(el, fn) {
 if (!el || typeof IntersectionObserver === 'undefined') { fn(); return null; }
@@ -151,7 +194,7 @@ renderVals() {
 const st = this.state || {};
 const accent = this.props.accent ?? '#005baa';
 const nx = st.nx || 0;
-const v = { accent, labels: this.props.labels ?? true, nxRef: this.nxRef, nxFill: (Math.max(0, nx - 1) / 2 * 100) + '%' };
+const v = { accent, labels: this.props.labels ?? true, nxRef: this.nxRef, askSprint: this.askSprint, nxFill: (Math.max(0, nx - 1) / 2 * 100) + '%' };
 for (let i = 0; i < 3; i++) v['nx' + i] = 'nx-step' + (nx > i ? ' nx-on' : '');
 return v;
 }

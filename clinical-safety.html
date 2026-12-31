@@ -50,6 +50,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 }
 }
 h1,h2,h3{text-wrap:balance}
+.st-list{margin:20px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:0 48px;font-size:16px;line-height:1.45}
+.st-list li{display:flex;justify-content:space-between;gap:6px 20px;padding:12px 0;border-top:1px solid #dce3eb}
+.st-list strong{flex:none;color:#00407A}
+@media (max-width:600px){.st-list li{flex-direction:column}}
+@media (max-width:640px){html{scroll-padding-top:72px}}
 </style>
 
 </head>
@@ -152,13 +157,15 @@ h1,h2,h3{text-wrap:balance}
 <!-- T5 REGULATION AND EVIDENCE -->
 <section id="regulation" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">T5</span>Regulation and evidence</span></sc-if>
 <div style="max-width: 1320px; margin: 0 auto; padding: 120px 32px">
-<h2 class="w-rise" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">On the pathway, and honest about the stage.</h2>
-<p style="margin: 20px 0 0; max-width: 900px; font-size: 18px; line-height: 1.6; color: #56657a">Two NHS standards matter most here: the Digital Technology Assessment Criteria (DTAC) and DCB0129, the clinical risk management standard for makers of health IT. Amagi is working towards both.</p>
-<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
-<div class="w-rise" style="background: #FFFFFF; border: 1px solid #dce3eb; border-radius: 16px; padding: 28px">
+<h2 class="w-rise" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: #00407A">Where we are with NHS standards</h2>
+<p style="margin: 20px 0 0; max-width: 900px; font-size: 18px; line-height: 1.6; color: #56657a">We're working towards DTAC and DCB0129, the two standards GP practices most often ask software suppliers about. Current status is below.</p>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 20px">
+<div class="w-rise" style="grid-column: 1 / -1; background: #FFFFFF; border: 1px solid #dce3eb; border-radius: 16px; padding: 28px">
 <div style="font-size: 13px; font-weight: 700; color: {{accent}}">Regulation</div>
 <p style="margin: 10px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 24px; line-height: 1.25; color: #00407A">Amagi is workflow software for practice teams.</p>
-<p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6">It doesn't diagnose or prescribe. We are working through the standards practices expect: Cyber Essentials, DTAC and DCB0129 (all in progress), and data protection agreements (being prepared). We'll update this box as each is completed. Your practice completes its own DCB0160 local safety assessment, and we provide templates and our safety documentation.</p>
+<p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6">It doesn't diagnose or prescribe.</p>
+<ul class="st-list"><li><span>Cyber Essentials</span> <strong>In progress with Acorn</strong></li><li><span>Digital Technology Assessment Criteria (DTAC)</span> <strong>In progress</strong></li><li><span>DCB0129, the clinical risk management standard for makers of health IT</span> <strong>In progress</strong></li><li><span>Data Security and Protection Toolkit (DSPT)</span> <strong>Planned</strong></li><li><span>Data protection agreements</span> <strong>Being prepared</strong></li><li><span>Information Commissioner's Office (ICO) registration</span> <strong>In place, number ZB716467</strong></li></ul>
+<p style="margin: 20px 0 0; font-size: 16px; line-height: 1.6">We'll update this box as each is completed. Your practice completes its own DCB0160 local safety assessment, and we provide templates and our safety documentation.</p>
 </div>
 <div class="w-rise" style="background: #FFFFFF; border: 1px solid #dce3eb; border-radius: 16px; padding: 28px">
 <div style="font-size: 13px; font-weight: 700; color: {{accent}}">Evidence</div>

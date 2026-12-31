@@ -74,7 +74,7 @@
   function morph(oldEl, newEl) {
     if (oldEl.nodeType === 3) { if (oldEl.nodeValue !== newEl.nodeValue) oldEl.nodeValue = newEl.nodeValue; return; }
     const keep = oldEl.localName === 'input' || oldEl.localName === 'textarea' || oldEl.localName === 'select';
-    for (const a of Array.from(oldEl.attributes)) if (!newEl.hasAttribute(a.name)) oldEl.removeAttribute(a.name);
+    for (const a of Array.from(oldEl.attributes)) if (!newEl.hasAttribute(a.name) && !(a.name === 'open' && oldEl.localName === 'details')) oldEl.removeAttribute(a.name);
     for (const a of Array.from(newEl.attributes)) {
       if (keep && a.name === 'value') continue;
       if (oldEl.getAttribute(a.name) !== a.value) oldEl.setAttribute(a.name, a.value);
