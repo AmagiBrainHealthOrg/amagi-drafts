@@ -7,6 +7,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="banner.css">
 <style>
 body{margin:0;background:#FFFFFF}
 a{color:#005baa}a:hover{color:#00427c}
@@ -71,8 +72,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @keyframes wRise{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}
 .w-expand{animation:wExpand linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
 @keyframes wExpand{from{clip-path:inset(0 7% round 48px)}to{clip-path:inset(0 0 round 0px)}}
-.w-marquee{animation:wMarq linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
-@keyframes wMarq{from{transform:translateX(6%)}to{transform:translateX(-40%)}}
 .w-line{animation:wLine linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
 @keyframes wLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .w-grid{animation:wGrid linear both;animation-timeline:view();animation-range:entry 0% cover 50%}
@@ -142,7 +141,7 @@ h1,h2,h3{text-wrap:balance}
 </div>
 </section>
 
-<div aria-hidden="true" style="overflow: clip; padding: 56px 0 24px; white-space: nowrap"><div class="w-marquee" style="display: inline-block; padding-left: 4vw; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(64px, 11vw, 168px); letter-spacing: -0.045em; line-height: 1; color: #00407A">No family left to navigate <span style="color: {{accent}}">alone.</span> No family left to navigate <span style="color: {{accent}}">alone.</span></div></div>
+<div class="banner" aria-hidden="true"><div class="banner-track">No family left to navigate <b>alone.</b> No family left to navigate <b>alone.</b> No family left to navigate <b>alone.</b> No family left to navigate <b>alone.</b></div></div>
 
 <!-- A4 ADVISERS -->
 <section id="advisers" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">A4</span>Clinical Advisory Group</span></sc-if>

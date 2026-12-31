@@ -7,6 +7,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="banner.css">
 <style>
 body{margin:0;background:#FFFFFF}
 a{color:#005baa}a:hover{color:#00427c}
@@ -165,8 +166,6 @@ a{color:#005baa}a:hover{color:#00427c}
 @keyframes wRise{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}
 .w-expand{animation:wExpand linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
 @keyframes wExpand{from{clip-path:inset(0 7% round 48px)}to{clip-path:inset(0 0 round 0px)}}
-.w-marquee{animation:wMarq linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
-@keyframes wMarq{from{transform:translateX(6%)}to{transform:translateX(-40%)}}
 .w-line{animation:wLine linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
 @keyframes wLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .w-grid{animation:wGrid linear both;animation-timeline:view();animation-range:entry 0% cover 50%}
@@ -248,7 +247,7 @@ h1,h2,h3{text-wrap:balance}
 </div>
 </section>
 
-<div aria-hidden="true" style="overflow: clip; padding: 56px 0 24px; white-space: nowrap"><div class="w-marquee" style="display: inline-block; padding-left: 4vw; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(64px, 11vw, 168px); letter-spacing: -0.045em; line-height: 1; color: #00407A">Observe <span style="color: {{accent}}">Flag</span> Review Act Observe <span style="color: {{accent}}">Flag</span> Review Act</div></div>
+<div class="banner" aria-hidden="true"><div class="banner-track">Observe <b>Flag</b> Review Act Observe <b>Flag</b> Review Act Observe <b>Flag</b> Review Act Observe <b>Flag</b> Review Act</div></div>
 <!-- PATHWAY -->
 <section id="pathway" style="position: relative"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">07</span>Pathway</span></sc-if><div aria-hidden="true" class="w-expand" style="position: absolute; inset: 0; background: #e3eefa"></div><div style="position: relative; max-width: 1320px; margin: 0 auto; padding: 120px 32px">
 <h2 class="w-rise" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(32px, 4vw, 52px); line-height: 1.06; letter-spacing: -0.03em; color: #00407A">One pathway, from first concern to annual review.</h2>
@@ -338,7 +337,7 @@ h1,h2,h3{text-wrap:balance}
 </div>
 </section>
 
-<div aria-hidden="true" style="overflow: clip; padding: 56px 0 24px; white-space: nowrap"><div class="w-marquee" style="display: inline-block; padding-left: 4vw; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(64px, 11vw, 168px); letter-spacing: -0.045em; line-height: 1; color: #00407A">No black box. Every rule <span style="color: {{accent}}">reviewed.</span> No black box. Every rule <span style="color: {{accent}}">reviewed.</span></div></div>
+<div class="banner" aria-hidden="true"><div class="banner-track">No black box. Every rule <b>reviewed.</b> No black box. Every rule <b>reviewed.</b> No black box. Every rule <b>reviewed.</b> No black box. Every rule <b>reviewed.</b></div></div>
 <!-- SAFETY -->
 <section id="safety" style="position: relative; overflow: clip"><sc-if value="{{labels}}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position: absolute; top: 14px; left: 14px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 6px; background: #d6336c; color: #FFFFFF; font-family: Inter, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.2; pointer-events: none"><span style="padding: 2px 6px; border-radius: 4px; background: #FFFFFF; color: #d6336c">13</span>Clinical safety</span></sc-if><div aria-hidden="true" class="w-grid" style="position: absolute; inset: 0; background-image: linear-gradient(#dce3eb 1px, transparent 1px), linear-gradient(90deg, #dce3eb 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(ellipse 55% 75% at 72% 50%, #000 25%, transparent 75%); mask-image: radial-gradient(ellipse 55% 75% at 72% 50%, #000 25%, transparent 75%)"></div>
 <div style="position: relative; max-width: 1320px; margin: 0 auto; padding: 120px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px 80px; align-items: center">

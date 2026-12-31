@@ -1,0 +1,6 @@
+/* Scrolling text banners between sections. Shared by every page that has one. */
+.banner{overflow:clip;padding:56px 0 24px;white-space:nowrap}
+.banner-track{display:inline-block;padding-left:4vw;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(32px,5.5vw,84px);letter-spacing:-0.045em;line-height:1;color:#00407A;animation:banner-slide linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+.banner-track b{font-weight:inherit;color:#005baa}
+@keyframes banner-slide{from{transform:translateX(6%)}to{transform:translateX(-40%)}}
+@media (prefers-reduced-motion:reduce){.banner-track{animation:none}}
